@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grades Manager</title>
+</head>
+<body>
+
+    <h1>Student Grades Manager</h1>
+
+    <h2>Add New Student</h2>
+
+    <label for="studentName">Student Name:</label>
+    <input type="text" id="studentName" placeholder="Enter student name">
+
+    <br><br>
+
+    <label for="studentGrades">Student Grades:</label>
+    <input type="text" id="studentGrades"
+           placeholder="Example: 90, 85, 70">
+
+    <br><br>
+
+    <button onclick="addStudent()">Add Student</button>
+
+    <p id="message"></p>
+
+    <h2>Students Results</h2>
+
+    <div id="results">
+        <p>No students added yet.</p>
+    </div>
+
+    <script>
+        // Array to store student objects
+        const students = [];
+
+        // Function to calculate the total grades
+        function calculateTotal(student) {
+            let total = 0;
+
+            for (let i = 0; i < student.grades.length; i++) {
+                total += student.grades[i];
+            }
+
+            return total;
+        }
+
+        // Function to calculate the average grades
+        function calculateAverage(student) {
+            if (student.grades.length === 0) {
+                return 0;
+            }
+
+            const total = calculateTotal(student);
+
+            return total / student.grades.length;
+        }
+
+        // Function to display all students
+        function displayStudents() {
+            const results = document.getElementById("results");
+
+            results.innerHTML = "";
+
+            if (students.length === 0) {
+                results.textContent = "No students added yet.";
+                return;
+            }
+
+            for (let i = 0; i < students.length; i++) {
+                const student = students[i];
+
+                const total = calculateTotal(student);
+                const average = calculateAverage(student);
+
+                const studentCard = document.createElement("div");
+
+                const name = document.createElement("h3");
+                name.textContent = student.name;
+
+                const grades = document.createElement("p");
+                grades.textContent = "Grades: " + student.grades.join(", ");
+
+                const totalResult = document.createElement("p");
+                totalResult.textContent = "Total: " + total;
+
+                const averageResult = document.createElement("p");
+                averageResult.textContent = "Average: " + average;
+
+                studentCard.appendChild(name);
+                studentCard.appendChild(grades);
+                studentCard.appendChild(totalResult);
+                studentCard.appendChild(averageResult);
+
+                results.appendChild(studentCard);
+                results.appendChild(document.createElement("hr"));
+            }
+        }
+
+        // Function to add a new student
+        function addStudent() {
+            const nameInput = document.getElementById("studentName");
+            const gradesInput = document.getElementById("studentGrades");
+            const message = document.getElementById("message");
+
+            const name = nameInput.value.trim();
+            const gradesText = gradesInput.value.trim();
+
+            if (name === "" || gradesText === "") {
+                message.textContent = "Please enter the student name and grades.";
+                return;
+            }
+
+            const gradeValues = gradesText.split(",");
+
+            const grades = [];
+
+            for (let i = 0; i < gradeValues.length; i++) {
+                const value = gradeValues[i].trim();
+
+                if (value === "" || !/^\d+(\.\d+)?$/.test(value)) {
+                    message.textContent = "Please enter valid numbers separated by commas.";
+                    return;
+                }
+
+                const grade = Number(value);
+
+                if (grade < 0 || grade > 100) {
+                    message.textContent = "Grades must be between 0 and 100.";
+                    return;
+                }
+
+                grades.push(grade);
+            }
+
+            // Create a student object
+            const student = {
+                name: name,
+                grades: grades
+            };
+
+            // Store the student object in the array
+            students.push(student);
+
+            // Clear the input fields
+            nameInput.value = "";
+            gradesInput.value = "";
+
+            message.textContent = "Student added successfully!";
+
+            // Display updated student results
+            displayStudents();
+        }
+    </script>
+
+</body>
+</html>

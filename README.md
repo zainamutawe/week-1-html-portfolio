@@ -16,6 +16,8 @@ In Day 12, I practiced JavaScript conditions by building a Student Grade Classif
 
 In Day 13, I practiced JavaScript loops and arrays by building an interactive Student Grades Statistics application. The application allows users to enter multiple grades and calculates their total and average.
 
+In Day 14, I practiced JavaScript Functions and Objects by building an interactive Student Grades Manager application. The application allows users to add multiple students, enter their grades, and calculate each student’s total and average using reusable functions.
+
 
 # 2. Technologies Used
 
@@ -97,6 +99,7 @@ Week 1 - HTML/
     ├── calculator.html
     ├── grade-classifier.html
     ├── grade-statistics.html
+    ├── student-functions.html
     │
     ├── images/
     │   ├── day-11-calculator.png
@@ -108,12 +111,14 @@ Week 1 - HTML/
     │   ├── day-12-fail.png
     │   ├── day-13-empty-state.png
     │   ├── day-13-grades-list.png
-    │   └── day-13-statistics-result.png
+    │   ├── day-13-statistics-result.png
+    │   └── day-14-student-results.png
     │
     └── notes/
         ├── day-11-notes.md
         ├── day-12-notes.md
-        └── day-13-notes.md
+        ├── day-13-notes.md
+        └── day-14-notes.md
 
     
 # 4. Setup & Run Instructions
@@ -145,6 +150,14 @@ Running the Student Grades Statistics Application:
 4. Repeat to add more grades.
 5. Click Calculate Statistics to display the total and average.
 
+Running the Student Grades Manager Application:
+
+1. Open Week 3 - JavaScript/student-functions.html in Google Chrome.
+2. Enter a student’s name.
+3. Enter the student’s grades separated by commas.
+4. Click the Add Student button.
+5. Repeat to add more students.
+6. View each student’s grades, total, and average in the results section.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -235,7 +248,7 @@ Running the Student Grades Statistics Application:
 
 ![Day 12 - Fail Result](<Week 3 - JavaScript/images/day-12-fail.png>)
 
-**Day 13 - Student Grades Statistics**
+## Day 13 - Student Grades Statistics
 
 **Empty State**
 ![Day 13 - Empty State](<Week 3 - JavaScript/images/day-13-empty-state.png>)
@@ -246,6 +259,9 @@ Running the Student Grades Statistics Application:
 **Statistics Result**
 ![Day 13 - Statistics Result](<Week 3 - JavaScript/images/day-13-statistics-result.png>)
 
+### Day 14 - Student Grades Manager 
+
+![Day 14 - Student Grades Manager](<Week 3 - JavaScript/images/day-14-student-results.png>)
 
 
 # 6. Known Limitations
@@ -404,3 +420,50 @@ Test Case 1:
 
 The Student Grades Statistics application worked successfully.
 The tested input produced the expected total and average.
+
+### Day 14 - Functions and Objects
+
+* Learned how to create and use Objects in JavaScript.
+* Practiced storing student information using Object properties.
+* Created reusable Functions to calculate student grade statistics.
+* Practiced using function parameters and return values.
+* Used Arrays to store multiple student grades.
+* Built an interactive Student Grades Manager application.
+* Allowed users to add multiple students and enter their grades.
+* Calculated the total and average for each student.
+
+Testing:
+
+Test Case 1:
+
+* Student: Ahmad
+* Grades: 80, 95, 70, 85, 90
+* Expected Total: 420
+* Actual Total: 420
+* Expected Average: 84
+* Actual Average: 84
+* Status: Passed
+
+Test Case 2:
+
+* Student: Zaina
+* Grades: 80, 70, 60
+* Expected Total: 210
+* Actual Total: 210
+* Expected Average: 70
+* Actual Average: 70
+* Status: Passed
+
+Test Case 3:
+
+* Student: Lina
+* Grades: 80, 90, 100
+* Expected Total: 270
+* Actual Total: 270
+* Expected Average: 90
+* Actual Average: 90
+* Status: Passed
+
+Result:
+
+The Student Grades Manager application worked successfully. All three test cases produced the expected totals and averages.
