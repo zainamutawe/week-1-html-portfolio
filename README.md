@@ -4,11 +4,13 @@
 
 This project is part of my Full Stack Java learning journey.
 
-It documents my progress in learning HTML and CSS by building a three-page portfolio website and practicing web development fundamentals.
+It documents my progress in learning HTML, CSS, and JavaScript through practical projects and exercises.
 
-The project includes HTML structure, navigation, forms, CSS selectors, typography, the CSS box model, and reusable cards.
+The project started with building a three-page portfolio website and practicing web development fundamentals.
 
-The project also includes Flexbox layouts with a navigation bar and responsive card row.
+It includes HTML structure, navigation, forms, CSS selectors, typography, the CSS box model, reusable cards, Flexbox layouts, CSS Grid, and responsive design using media queries.
+
+In Week 3, I started learning JavaScript fundamentals by building a simple calculator and practicing variables, data types, and basic arithmetic operations.
 
 
 
@@ -21,6 +23,7 @@ The project also includes Flexbox layouts with a navigation bar and responsive c
 * Google Chrome
 * Git 
 * GitHub
+* JavaScript
 
 
 
@@ -49,44 +52,55 @@ Week 1 - HTML/
 │   ├── day-04-notes.md
 │   └── day-05-notes.md
 │
-└── Week 2 - CSS/
-    │
-    ├── reusable-cards.html
-    ├── flexbox.html
-    ├── grid-gallery.html
-    ├── style.css
+├── Week 2 - CSS/
+│   ├── reusable-cards.html
+│   ├── flexbox.html
+│   ├── grid-gallery.html
+│   ├── style.css
+│   │
+│   ├── images/
+│   │   ├── day-06-personal-page.png
+│   │   ├── day-06-registration-form.png
+│   │   ├── day-06-trainee-directory.png
+│   │   ├── day-07-reusable-cards.png
+│   │   ├── day-08-flexbox-desktop.png
+│   │   ├── day-08-flexbox-responsive.png
+│   │   ├── day-09-grid-desktop.png
+│   │   ├── day-09-grid-responsive.png
+│   │   ├── day-10-personal-mobile.png
+│   │   ├── day-10-personal-tablet.png
+│   │   ├── day-10-personal-desktop.png
+│   │   ├── day-10-registration-mobile.png
+│   │   ├── day-10-registration-tablet.png
+│   │   ├── day-10-registration-desktop.png
+│   │   ├── day-10-trainee-mobile.png
+│   │   ├── day-10-trainee-tablet.png
+│   │   ├── day-10-trainee-desktop.png
+│   │   ├── image1.jpg
+│   │   ├── image2.jpg
+│   │   ├── image3.jpg
+│   │   ├── image4.jpg
+│   │   ├── image5.jpg
+│   │   └── image6.jpg
+│   │
+│   └── notes/
+│       ├── day-06-notes.md
+│       ├── day-07-notes.md
+│       ├── day-08-notes.md
+│       ├── day-09-notes.md
+│       └── day-10-notes.md
+│
+└── Week 3 - JavaScript/
+    ├── calculator.html
     │
     ├── images/
-    │   ├── day-06-personal-page.png
-    │   ├── day-06-registration-form.png
-    │   ├── day-06-trainee-directory.png
-    │   ├── day-07-reusable-cards.png
-    │   ├── day-08-flexbox-desktop.png
-    │   ├── day-08-flexbox-responsive.png
-    │   ├── day-09-grid-desktop.png
-    │   ├── day-09-grid-responsive.png
-    │   ├── day-10-personal-mobile.png
-    │   ├── day-10-personal-tablet.png
-    │   ├── day-10-personal-desktop.png
-    │   ├── day-10-registration-mobile.png
-    │   ├── day-10-registration-tablet.png
-    │   ├── day-10-registration-desktop.png
-    │   ├── day-10-trainee-mobile.png
-    │   ├── day-10-trainee-tablet.png
-    │   ├── day-10-trainee-desktop.png
-    │   ├── image1.jpg
-    │   ├── image2.jpg
-    │   ├── image3.jpg
-    │   ├── image4.jpg
-    │   ├── image5.jpg
-    │   └── image6.jpg
+    │   ├── day-11-calculator.png
+    │   ├── day-11-addition.png
+    │   ├── day-11-division.png
+    │   └── day-11-by-zero.png
     │
     └── notes/
-        ├── day-06-notes.md
-        ├── day-07-notes.md
-        ├── day-08-notes.md
-        ├── day-09-notes.md
-        └── day-10-notes.md
+        └── day-11-notes.md
 
 # 4. Setup & Run Instructions
 
@@ -99,7 +113,11 @@ Week 1 - HTML/
 4. Check that the CSS styling is displayed correctly.
 5. Use the navigation menu to move between the three portfolio pages.
 
-
+6. Running the JavaScript Calculator
+7. Open calculator.html in Google Chrome.
+8. Enter two numbers.
+9. Select an arithmetic operation.
+10. Click the Calculate button to display the result.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -172,7 +190,15 @@ Week 1 - HTML/
 
 ![Trainee Directory - Desktop](<Week 2 - CSS/images/day-10-trainee-desktop.png>)
 
+### Day 11 - JavaScript Calculator
 
+![Day 11 - Calculator](<Week 3 - JavaScript/images/day-11-calculator.png>)
+
+![Day 11 - Addition Test](<Week 3 - JavaScript/images/day-11-addition.png>)
+
+![Day 11 - Division Test](<Week 3 - JavaScript/images/day-11-division.png>)
+
+![Day 11 - Division by Zero Test](<Week 3 - JavaScript/images/day-11-by-zero.png>)
 
 
 # 6. Known Limitations
@@ -257,3 +283,13 @@ NO Known limitation at this stage.
 - Tested the pages on mobile, tablet, and desktop screen sizes.
 - Saved screenshots documenting the responsive layouts.
 - Completed Day 10 learning notes.
+
+### Day 11 - Variables and Data Types
+
+- Practiced using let and const.
+- Worked with String, Number, and Boolean data types.
+- Practiced converting values using Number() and String().
+- Built a simple calculator supporting addition, subtraction, multiplication, and division.
+- Added an error message to prevent division by zero.
+- Tested addition, division, and division by zero.
+- Documented the project and testing results.
