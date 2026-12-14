@@ -2,6 +2,8 @@
 
 # 1. Project Description
 
+1. Project Description
+
 This project is part of my Full Stack Java learning journey.
 
 It documents my progress in learning HTML, CSS, and JavaScript through practical projects and exercises.
@@ -18,6 +20,8 @@ In Day 13, I practiced JavaScript loops and arrays by building an interactive St
 
 In Day 14, I practiced JavaScript Functions and Objects by building an interactive Student Grades Manager application. The application allows users to add multiple students, enter their grades, and calculate each student’s total and average using reusable functions.
 
+In Day 15, I practiced DOM manipulation and event handling by building an Interactive Grade Calculator. The application allows users to enter a student’s name and multiple grades, validates the input, and dynamically displays the total, average, and grade classification.
+
 
 # 2. Technologies Used
 
@@ -33,29 +37,29 @@ In Day 14, I practiced JavaScript Functions and Objects by building an interacti
 
 # 3. Project Structure
 
-
-Week 1 - HTML/
+week-1-html-portfolio/
 │
-├── index.html
-├── personal-page.html
-├── trainee-directory.html
-├── registration-form.html
-├── README.md
-│
-├── images/
-│   ├── day-01-page.png
-│   ├── day-02-personal-page.png
-│   ├── day-03-trainee-directory.png
-│   ├── day-04-registration-form.png
-│   ├── day-05-portfolio.png
-│   └── developer-avatar.png
-│
-├── notes/
-│   ├── day-01-notes.md
-│   ├── day-02-notes.md
-│   ├── day-03-notes.md
-│   ├── day-04-notes.md
-│   └── day-05-notes.md
+├── Week 1 - HTML/
+│   ├── index.html
+│   ├── personal-page.html
+│   ├── trainee-directory.html
+│   ├── registration-form.html
+│   ├── README.md
+│   │
+│   ├── images/
+│   │   ├── day-01-page.png
+│   │   ├── day-02-personal-page.png
+│   │   ├── day-03-trainee-directory.png
+│   │   ├── day-04-registration-form.png
+│   │   ├── day-05-portfolio.png
+│   │   └── developer-avatar.png
+│   │
+│   └── notes/
+│       ├── day-01-notes.md
+│       ├── day-02-notes.md
+│       ├── day-03-notes.md
+│       ├── day-04-notes.md
+│       └── day-05-notes.md
 │
 ├── Week 2 - CSS/
 │   ├── reusable-cards.html
@@ -95,69 +99,112 @@ Week 1 - HTML/
 │       ├── day-09-notes.md
 │       └── day-10-notes.md
 │
-└── Week 3 - JavaScript/
-    ├── calculator.html
-    ├── grade-classifier.html
-    ├── grade-statistics.html
-    ├── student-functions.html
-    │
-    ├── images/
-    │   ├── day-11-calculator.png
-    │   ├── day-11-addition.png
-    │   ├── day-11-division.png
-    │   ├── day-11-by-zero.png
-    │   ├── day-12-excellent.png
-    │   ├── day-12-good.png
-    │   ├── day-12-fail.png
-    │   ├── day-13-empty-state.png
-    │   ├── day-13-grades-list.png
-    │   ├── day-13-statistics-result.png
-    │   └── day-14-student-results.png
-    │
-    └── notes/
-        ├── day-11-notes.md
-        ├── day-12-notes.md
-        ├── day-13-notes.md
-        └── day-14-notes.md
+├── Week 3 - JavaScript/
+│   ├── calculator.html
+│   ├── grade-classifier.html
+│   ├── grade-statistics.html
+│   ├── student-functions.html
+│   ├── grade-calculator.html
+│   │
+│   ├── images/
+│   │   ├── day-11-calculator.png
+│   │   ├── day-11-addition.png
+│   │   ├── day-11-division.png
+│   │   ├── day-11-by-zero.png
+│   │   ├── day-12-excellent.png
+│   │   ├── day-12-good.png
+│   │   ├── day-12-fail.png
+│   │   ├── day-13-empty-state.png
+│   │   ├── day-13-grades-list.png
+│   │   ├── day-13-statistics-result.png
+│   │   ├── day-14-student-results.png
+│   │   ├── day-15-valid-grades.png
+│   │   ├── day-15-ahmad-valid-grades.png
+│   │   ├── day-15-empty-student-name.png
+│   │   ├── day-15-empty-grades.png
+│   │   ├── day-15-non-numeric-grades.png
+│   │   ├── day-15-grade-above-maximum.png
+│   │   └── day-15-final-result.png
+│   │
+│   └── notes/
+│       ├── day-11-notes.md
+│       ├── day-12-notes.md
+│       ├── day-13-notes.md
+│       ├── day-14-notes.md
+│       └── day-15-notes.md
+│
+└── README.md
+
 
     
 # 4. Setup & Run Instructions
 
-1. Open the project folder in Visual Studio Code.
-2. Open one of the HTML pages:
+
+Opening the Project
+
+1. Open the main project folder in Visual Studio Code.
+2. Navigate to the weekly folder containing the project you want to run.
+3. Open the selected HTML file in Google Chrome.
+
+Running the HTML Portfolio
+
+1. Open the Week 1 - HTML folder.
+2. Open one of the following HTML pages:
+    * index.html
     * personal-page.html
     * trainee-directory.html
     * registration-form.html
 3. Open the selected HTML file in Google Chrome.
+4. Use the navigation menu to move between the portfolio pages.
+
+Running the CSS Projects
+
+1. Open the Week 2 - CSS folder.
+2. Open one of the following HTML files:
+    * reusable-cards.html
+    * flexbox.html
+    * grid-gallery.html
+3. Open the selected HTML file in Google Chrome.
 4. Check that the CSS styling is displayed correctly.
-5. Use the navigation menu to move between the three portfolio pages.
 
-6. Running the JavaScript Calculator
-7. Open calculator.html in Google Chrome.
-8. Enter two numbers.
-9. Select an arithmetic operation.
-10. Click the Calculate button to display the result.
-11. Running the Student Grade Classification Tool
-12. Open grade-classifier.html in Google Chrome.
-13. Enter a student's grade.
-14. Click the Classify Grade button to display the classification.
+Running the JavaScript Calculator
 
-Running the Student Grades Statistics Application:
+1. Open the Week 3 - JavaScript folder.
+2. Open calculator.html in Google Chrome.
+3. Enter two numbers.
+4. Select an arithmetic operation.
+5. Click the Calculate button to display the result.
+
+Running the Student Grade Classification Tool
+
+1. Open grade-classifier.html in Google Chrome.
+2. Enter a student’s grade.
+3. Click the Classify Grade button to display the classification.
+
+Running the Student Grades Statistics Application
 
 1. Open grade-statistics.html in Google Chrome.
-2. Enter a student's grade.
+2. Enter a student’s grade.
 3. Click the Add Grade button.
 4. Repeat to add more grades.
 5. Click Calculate Statistics to display the total and average.
 
-Running the Student Grades Manager Application:
+Running the Student Grades Manager Application
 
-1. Open Week 3 - JavaScript/student-functions.html in Google Chrome.
+1. Open student-functions.html in Google Chrome.
 2. Enter a student’s name.
 3. Enter the student’s grades separated by commas.
 4. Click the Add Student button.
 5. Repeat to add more students.
 6. View each student’s grades, total, and average in the results section.
+
+Running the Interactive Grade Calculator
+
+1. Open grade-calculator.html in Google Chrome.
+2. Enter the student’s name.
+3. Enter multiple grades separated by commas.
+4. Click the Calculate Results button.
+5. View the student’s grades, total, average, and classification.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -263,7 +310,21 @@ Running the Student Grades Manager Application:
 
 ![Day 14 - Student Grades Manager](<Week 3 - JavaScript/images/day-14-student-results.png>)
 
+### Day 15 - Interactive Grade Calculator
 
+![Day 15 - Valid Grades](<Week 3 - JavaScript/images/day-15-valid-grades.png>)
+
+![Day 15 - Ahmad Valid Grades](<Week 3 - JavaScript/images/day-15-ahmad-valid-grades.png>)
+
+![Day 15 - Empty Student Name](<Week 3 - JavaScript/images/day-15-empty-student-name.png>)
+
+![Day 15 - Empty Grades](<Week 3 - JavaScript/images/day-15-empty-grades.png>)
+
+![Day 15 - Non-numeric Grades](<Week 3 - JavaScript/images/day-15-non-numeric-grades.png>)
+
+![Day 15 - Grade Above Maximum](<Week 3 - JavaScript/images/day-15-grade-above-maximum.png>)
+
+![Day 15 - Final Result](<Week 3 - JavaScript/images/day-15-final-result.png>)
 # 6. Known Limitations
 NO Known limitation at this stage.
 
@@ -467,3 +528,74 @@ Test Case 3:
 Result:
 
 The Student Grades Manager application worked successfully. All three test cases produced the expected totals and averages.
+
+### Day 15 - DOM and Events
+
+* Learned how to access and update HTML elements using the DOM.
+* Practiced handling user interactions using JavaScript events.
+* Used event handling to respond to button clicks.
+* Practiced displaying dynamic results and messages on the webpage.
+* Built an Interactive Grade Calculator.
+* Allowed users to enter a student name and multiple grades.
+* Calculated the total and average of the entered grades.
+* Displayed the student’s grade classification.
+* Added input validation for empty and invalid inputs.
+* Improved the calculator’s appearance using CSS.
+
+Testing:
+
+Test Case 1:
+
+* Student: Zaina
+* Grades: 90, 85, 95, 75
+* Expected Total: 345
+* Actual Total: 345
+* Expected Average: 86.25
+* Actual Average: 86.25
+* Expected Classification: Very Good
+* Actual Classification: Very Good
+* Status: Passed
+
+Test Case 2:
+
+* Student: Ahmad
+* Grades: 50, 60, 70
+* Expected Total: 180
+* Actual Total: 180
+* Expected Average: 60
+* Actual Average: 60
+* Expected Classification: Pass
+* Actual Classification: Pass
+* Status: Passed
+
+Test Case 3:
+
+* Input: Empty student name
+* Expected Result: Display a validation message.
+* Actual Result: Validation message displayed.
+* Status: Passed
+
+Test Case 4:
+
+* Input: Empty grades
+* Expected Result: Display a validation message.
+* Actual Result: Validation message displayed.
+* Status: Passed
+
+Test Case 5:
+
+* Input: 90, abc, 80
+* Expected Result: Display a validation message.
+* Actual Result: Validation message displayed.
+* Status: Passed
+
+Test Case 6:
+
+* Input: 90, 120, 80
+* Expected Result: Display a validation message.
+* Actual Result: Validation message displayed.
+* Status: Passed
+
+Result:
+
+The Interactive Grade Calculator worked successfully. The tested cases produced the expected results, and invalid inputs were handled using validation messages.
