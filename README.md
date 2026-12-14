@@ -14,6 +14,8 @@ In Week 3, I started learning JavaScript fundamentals by building a simple calcu
 
 In Day 12, I practiced JavaScript conditions by building a Student Grade Classification Tool using if, else if, and else statements.
 
+In Day 13, I practiced JavaScript loops and arrays by building an interactive Student Grades Statistics application. The application allows users to enter multiple grades and calculates their total and average.
+
 
 # 2. Technologies Used
 
@@ -28,6 +30,7 @@ In Day 12, I practiced JavaScript conditions by building a Student Grade Classif
 
 
 # 3. Project Structure
+
 
 Week 1 - HTML/
 │
@@ -93,6 +96,7 @@ Week 1 - HTML/
 └── Week 3 - JavaScript/
     ├── calculator.html
     ├── grade-classifier.html
+    ├── grade-statistics.html
     │
     ├── images/
     │   ├── day-11-calculator.png
@@ -101,12 +105,17 @@ Week 1 - HTML/
     │   ├── day-11-by-zero.png
     │   ├── day-12-excellent.png
     │   ├── day-12-good.png
-    │   └── day-12-fail.png
+    │   ├── day-12-fail.png
+    │   ├── day-13-empty-state.png
+    │   ├── day-13-grades-list.png
+    │   └── day-13-statistics-result.png
     │
     └── notes/
         ├── day-11-notes.md
-        └── day-12-notes.md
+        ├── day-12-notes.md
+        └── day-13-notes.md
 
+    
 # 4. Setup & Run Instructions
 
 1. Open the project folder in Visual Studio Code.
@@ -127,6 +136,16 @@ Week 1 - HTML/
 12. Open grade-classifier.html in Google Chrome.
 13. Enter a student's grade.
 14. Click the Classify Grade button to display the classification.
+
+Running the Student Grades Statistics Application:
+
+1. Open grade-statistics.html in Google Chrome.
+2. Enter a student's grade.
+3. Click the Add Grade button.
+4. Repeat to add more grades.
+5. Click Calculate Statistics to display the total and average.
+
+
 # 5. Screenshots
 ## Day 1 - HTML Page
 
@@ -215,6 +234,19 @@ Week 1 - HTML/
 ![Day 12 - Good Result](<Week 3 - JavaScript/images/day-12-good.png>)
 
 ![Day 12 - Fail Result](<Week 3 - JavaScript/images/day-12-fail.png>)
+
+**Day 13 - Student Grades Statistics**
+
+**Empty State**
+![Day 13 - Empty State](<Week 3 - JavaScript/images/day-13-empty-state.png>)
+
+**Grades List**
+![Day 13 - Grades List](<Week 3 - JavaScript/images/day-13-grades-list.png>)
+
+**Statistics Result**
+![Day 13 - Statistics Result](<Week 3 - JavaScript/images/day-13-statistics-result.png>)
+
+
 
 # 6. Known Limitations
 NO Known limitation at this stage.
@@ -347,3 +379,28 @@ Test Case 3:
 **Result:**
 
 The Student Grade Classification Tool worked successfully. All tested cases produced the expected results.
+
+### Day 13 - Loops and Arrays
+
+- Learned how to create and use Arrays in JavaScript.
+- Practiced using for loops to iterate through array elements.
+- Used array length and push().
+- Created an interactive Student Grades Statistics application.
+- Allowed users to enter and store multiple grades.
+- Calculated the total and average of the entered grades.
+
+**Testing:**
+
+Test Case 1:
+- Input: 90, 85, 70, 95, 80
+- Expected Total: 420
+- Actual Total: 420
+- Expected Average: 84
+- Actual Average: 84
+- Status: Passed
+
+
+**Result:**
+
+The Student Grades Statistics application worked successfully.
+The tested input produced the expected total and average.

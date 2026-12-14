@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grades Statistics</title>
+</head>
+<body>
+
+    <h1>Student Grades Statistics</h1>
+
+    <label for="gradeInput">Enter Student Grade:</label>
+    <input type="number" id="gradeInput" placeholder="Enter a grade">
+
+    <button onclick="addGrade()">Add Grade</button>
+
+    <h2>Grades List:</h2>
+    <p id="gradesList">No grades added yet.</p>
+
+    <button onclick="calculateStatistics()">Calculate Statistics</button>
+
+    <h2>Results:</h2>
+    <p id="total">Total: </p>
+    <p id="average">Average: </p>
+
+    <script>
+        // Array to store student grades
+        const grades = [];
+
+        // Function to add a grade
+        function addGrade() {
+            const gradeInput = document.getElementById("gradeInput");
+            const grade = Number(gradeInput.value);
+
+            if (gradeInput.value === "") {
+                alert("Please enter a grade.");
+                return;
+            }
+
+            grades.push(grade);
+
+            document.getElementById("gradesList").textContent =
+                grades.join(", ");
+
+            gradeInput.value = "";
+        }
+
+        // Function to calculate total and average
+        function calculateStatistics() {
+            if (grades.length === 0) {
+                alert("Please add at least one grade.");
+                return;
+            }
+
+            let total = 0;
+
+            // Loop through the grades array
+            for (let i = 0; i < grades.length; i++) {
+                total += grades[i];
+            }
+
+            const average = total / grades.length;
+
+            // Display results
+            document.getElementById("total").textContent =
+                "Total: " + total;
+
+            document.getElementById("average").textContent =
+                "Average: " + average;
+        }
+    </script>
+
+</body>
+</html>
