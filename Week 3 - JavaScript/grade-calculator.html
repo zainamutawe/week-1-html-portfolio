@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Grade Calculator</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f9;
+        margin: 0;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    h1 {
+        color: #263b5e;
+        margin-bottom: 30px;
+    }
+
+    label {
+        display: block;
+        margin: 15px 0 8px;
+        color: #333;
+        font-weight: bold;
+    }
+
+    input {
+        padding: 10px;
+        width: 250px;
+        max-width: 90%;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 16px;
+    }
+
+    button {
+        display: block;
+        margin: 20px auto;
+        padding: 12px 24px;
+        background-color: #365f91;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #263b5e;
+    }
+
+    #result {
+        color: #263b5e;
+        margin-top: 25px;
+    }
+
+    #message {
+        color: #555;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+    <h1>Interactive Grade Calculator</h1>
+
+    <form id="gradeForm">
+
+        <label for="studentName">Student Name:</label>
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter student name"
+        >
+
+        <br><br>
+
+        <label for="grades">Enter Grades:</label>
+        <input
+            type="text"
+            id="grades"
+            placeholder="Example: 90, 85, 70, 95"
+        >
+
+        <br><br>
+
+        <button type="submit">Calculate Results</button>
+
+    </form>
+
+    <h2 id="message"></h2>
+
+    <div id="results"></div>
+
+    <script>
+
+        const gradeForm = document.getElementById("gradeForm");
+
+        gradeForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const studentName = document.getElementById("studentName").value.trim();
+
+            const gradesInput = document.getElementById("grades").value.trim();
+
+            const message = document.getElementById("message");
+
+            const results = document.getElementById("results");
+
+            message.textContent = "";
+            results.textContent = "";
+
+            // Validate student name
+            if (studentName === "") {
+                message.textContent = "Please enter the student name.";
+                return;
+            }
+
+            // Validate empty grades
+            if (gradesInput === "") {
+                message.textContent = "Please enter at least one grade.";
+                return;
+            }
+
+            // Convert the input into an array
+            const gradeValues = gradesInput.split(",");
+
+            const grades = [];
+
+            for (let i = 0; i < gradeValues.length; i++) {
+
+                const value = gradeValues[i].trim();
+
+                if (value === "" || !/^\d+(\.\d+)?$/.test(value)) {
+                    message.textContent =
+                        "Please enter valid numbers separated by commas.";
+                    return;
+                }
+
+                const grade = Number(value);
+
+                if (grade < 0 || grade > 100) {
+                    message.textContent =
+                        "Grades must be between 0 and 100.";
+                    return;
+                }
+
+                grades.push(grade);
+            }
+
+            // Calculate total
+            let total = 0;
+
+            for (let i = 0; i < grades.length; i++) {
+                total += grades[i];
+            }
+
+            // Calculate average
+            const average = total / grades.length;
+
+            // Classify average
+            let classification = "";
+
+            if (average >= 90) {
+                classification = "Excellent";
+            } else if (average >= 80) {
+                classification = "Very Good";
+            } else if (average >= 70) {
+                classification = "Good";
+            } else if (average >= 60) {
+                classification = "Pass";
+            } else {
+                classification = "Fail";
+            }
+
+            // Display results
+            results.innerHTML =
+                "<h2>Student Results</h2>" +
+                "<p>Student Name: " + studentName + "</p>" +
+                "<p>Grades: " + grades.join(", ") + "</p>" +
+                "<p>Total: " + total + "</p>" +
+                "<p>Average: " + average.toFixed(2) + "</p>" +
+                "<p>Classification: " + classification + "</p>";
+
+            message.textContent = "Results calculated successfully!";
+
+        });
+
+    </script>
+
+</body>
+</html>       
