@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Classification</title>
+</head>
+<body>
+
+    <h1>Student Grade Classification Tool</h1>
+
+    <label for="grade">Enter Student Grade:</label>
+    <input type="number" id="grade">
+
+    <button onclick="classifyGrade()">Classify Grade</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        const grade = 0;
+
+        function classifyGrade() {
+            const studentGrade = Number(document.getElementById("grade").value);
+            let classification = "";
+
+            if (studentGrade >= 90) {
+                classification = "Excellent";
+            } else if (studentGrade >= 80) {
+                classification = "Very Good";
+            } else if (studentGrade >= 70) {
+                classification = "Good";
+            } else if (studentGrade >= 60) {
+                classification = "Pass";
+            } else {
+                classification = "Fail";
+            }
+
+            document.getElementById("result").textContent =
+                "Student Classification: " + classification;
+        }
+    </script>
+
+</body>
+</html>

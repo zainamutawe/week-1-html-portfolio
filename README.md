@@ -12,7 +12,7 @@ It includes HTML structure, navigation, forms, CSS selectors, typography, the CS
 
 In Week 3, I started learning JavaScript fundamentals by building a simple calculator and practicing variables, data types, and basic arithmetic operations.
 
-
+In Day 12, I practiced JavaScript conditions by building a Student Grade Classification Tool using if, else if, and else statements.
 
 
 # 2. Technologies Used
@@ -92,15 +92,20 @@ Week 1 - HTML/
 │
 └── Week 3 - JavaScript/
     ├── calculator.html
+    ├── grade-classifier.html
     │
     ├── images/
     │   ├── day-11-calculator.png
     │   ├── day-11-addition.png
     │   ├── day-11-division.png
-    │   └── day-11-by-zero.png
+    │   ├── day-11-by-zero.png
+    │   ├── day-12-excellent.png
+    │   ├── day-12-good.png
+    │   └── day-12-fail.png
     │
     └── notes/
-        └── day-11-notes.md
+        ├── day-11-notes.md
+        └── day-12-notes.md
 
 # 4. Setup & Run Instructions
 
@@ -118,7 +123,10 @@ Week 1 - HTML/
 8. Enter two numbers.
 9. Select an arithmetic operation.
 10. Click the Calculate button to display the result.
-
+11. Running the Student Grade Classification Tool
+12. Open grade-classifier.html in Google Chrome.
+13. Enter a student's grade.
+14. Click the Classify Grade button to display the classification.
 # 5. Screenshots
 ## Day 1 - HTML Page
 
@@ -200,6 +208,13 @@ Week 1 - HTML/
 
 ![Day 11 - Division by Zero Test](<Week 3 - JavaScript/images/day-11-by-zero.png>)
 
+## Day 12 - Student Grade Classification Tool 
+
+![Day 12 - Excellent Result](<Week 3 - JavaScript/images/day-12-excellent.png>)
+
+![Day 12 - Good Result](<Week 3 - JavaScript/images/day-12-good.png>)
+
+![Day 12 - Fail Result](<Week 3 - JavaScript/images/day-12-fail.png>)
 
 # 6. Known Limitations
 NO Known limitation at this stage.
@@ -293,3 +308,42 @@ NO Known limitation at this stage.
 - Added an error message to prevent division by zero.
 - Tested addition, division, and division by zero.
 - Documented the project and testing results.
+
+### Day 12 - Conditions
+
+- Practiced JavaScript conditional statements using if, else if, and else.
+- Created a Student Grade Classification Tool.
+- Used Number() to convert the entered grade into a number.
+- Classified student grades based on conditional statements.
+- Tested the tool using different grade values.
+
+**Grade Classification Rules:**
+- 90 and above: Excellent
+- 80 and above: Very Good
+- 70 and above: Good
+- 60 and above: Pass
+- Below 60: Fail
+
+**Testing:**
+
+Test Case 1:
+- Input: 95
+- Expected Result: Excellent
+- Actual Result: Excellent
+- Status: Passed
+
+Test Case 2:
+- Input: 75
+- Expected Result: Good
+- Actual Result: Good
+- Status: Passed
+
+Test Case 3:
+- Input: 50
+- Expected Result: Fail
+- Actual Result: Fail
+- Status: Passed
+
+**Result:**
+
+The Student Grade Classification Tool worked successfully. All tested cases produced the expected results.
