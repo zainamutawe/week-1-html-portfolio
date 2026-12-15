@@ -22,22 +22,18 @@ In Day 14, I practiced JavaScript Functions and Objects by building an interacti
 
 In Day 15, I practiced DOM manipulation and event handling by building an Interactive Grade Calculator. The application allows users to enter a student’s name and multiple grades, validates the input, and dynamically displays the total, average, and grade classification.
 
-In Day 16, I practiced DOM updates by building a JavaScript To-Do List application. The application allows users to add, edit, and delete tasks dynamically using JavaScript DOM manipulation and event handling.
 
-In Day 17, I practiced JavaScript forms and validation by improving my To-Do List application. I added input validation to reject empty tasks, tasks shorter than 3 characters, and tasks longer than 50 characters. I also added clear error and success messages and validated task updates when editing existing tasks.
-
-TaskKeeper is a JavaScript To-Do List application that allows users to manage their daily tasks.
+TaskKeeper is a JavaScript To-Do application built as part of Week 4 of the Full-Stack Java learning roadmap.
 
 The application allows users to:
-- Add new tasks.
-- Edit existing tasks.
-- Delete tasks.
-- Validate task input and display useful feedback messages.
-- Save tasks using Local Storage.
-- Keep tasks saved after refreshing the page.
+- Add, edit, and delete tasks.
+- Mark tasks as completed or active.
+- Filter tasks by All, Active, and Completed status.
+- Validate task inputs and display helpful messages.
+- Save tasks using Local Storage and JSON.
+- Load suggested tasks from an external API using Fetch and async/await.
 
-This project demonstrates JavaScript fundamentals, DOM manipulation, event handling, form validation, and data persistence using JSON and Local Storage.
-
+The project demonstrates DOM manipulation, event handling, modern JavaScript features, array methods, and API integration.
 
 # 2. Technologies Used
 
@@ -147,6 +143,7 @@ week-1-html-portfolio/
 │   ├── index.html
 │   ├── day-17-todo-validation.html
 │   ├── day-18-todo-local-storage.html
+│   ├── day-19-modern-javascript.html
 │   ├── images/
 │   │   ├── day-16-todo-app-empty.png
 │   │   ├── day-16-todo-app-task-added.png
@@ -157,11 +154,18 @@ week-1-html-portfolio/
 │   │   ├── day-17-test-3-valid-task.png
 │   │   ├── day-17-test-4-invalid-edit.png
 │   │   ├── day-17-test-5-delete-task.png
-│   │   └── taskkeeper-task-persistence.png
+│   │   ├── taskkeeper-task-persistence.png
+│   │   ├── day-19-test-1-add-task.png
+│   │   ├── day-19-test-2-complete-active-filter.png
+│   │   ├── day-19-test-3-edit-task.png
+│   │   ├── day-19-test-4-undo-active-filter.png
+│   │   ├── day-19-test-5-delete-task.png
+│   │   └── day-19-test-6-fetch-suggestions.png
 │   └── notes/
 │       ├── day-16-notes.md
 │       ├── day-17-notes.md
-│       └── day-18-notes.md
+│       ├── day-18-notes.md
+│       └── day-19-notes.md
 │
 └── README.md
 
@@ -262,6 +266,15 @@ Running the To-Do List Validation Application
    - `day-17-todo-validation.html` – Day 17: Forms and Validation
    - `day-18-todo-local-storage.html` – Day 18: Local Storage and JSON
 4. Open the selected HTML file in your web browser
+
+## day -19
+
+1. Open the `Week 4 - JavaScript To-Do` folder.
+2. Open `day-19-modern-javascript.html`.
+3. Open the file in your web browser.
+4. Make sure you have an internet connection to load suggested tasks from the JSONPlaceholder API.
+
+No additional dependencies or installations are required.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -425,6 +438,20 @@ Running the To-Do List Validation Application
 
 ### Day 18 – Local Storage and JSON
 ![Task Persistence](images/taskkeeper-task-persistence.png)
+
+### Day 19 – Modern JavaScript
+
+![Add Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-1-add-task.png)
+
+![Complete and Active Filter](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-2-complete-active-filter.png)
+
+![Edit Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-3-edit-task.png)
+
+![Undo and Active Filter](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-4-undo-active-filter.png)
+
+![Delete Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-5-delete-task.png)
+
+![Fetch Suggestions](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-6-fetch-suggestions.png)
 
 
 # 6. Known Limitations
@@ -765,3 +792,10 @@ The To-Do List Validation application worked successfully. All five tested cases
 - Used `JSON.stringify()` and `JSON.parse()` to store and retrieve task data.
 - Tested adding, editing, and deleting tasks to verify that changes persist after refreshing the page.
 - Completed three test cases successfully.
+
+### Day 19 – Modern JavaScript
+- Practiced map(), filter(), and arrow functions.
+- Used async/await and fetch() to retrieve API data.
+- Added task editing and improved task filters.
+- Used JSON and Local Storage to persist tasks.
+- Completed six test cases successfully.
