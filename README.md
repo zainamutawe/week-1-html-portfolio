@@ -22,6 +22,8 @@ In Day 14, I practiced JavaScript Functions and Objects by building an interacti
 
 In Day 15, I practiced DOM manipulation and event handling by building an Interactive Grade Calculator. The application allows users to enter a student’s name and multiple grades, validates the input, and dynamically displays the total, average, and grade classification.
 
+In Day 16, I practiced DOM updates by building a JavaScript To-Do List application. The application allows users to add, edit, and delete tasks dynamically using JavaScript DOM manipulation and event handling.
+
 
 # 2. Technologies Used
 
@@ -36,6 +38,7 @@ In Day 15, I practiced DOM manipulation and event handling by building an Intera
 
 
 # 3. Project Structure
+
 
 week-1-html-portfolio/
 │
@@ -133,6 +136,18 @@ week-1-html-portfolio/
 │       ├── day-14-notes.md
 │       └── day-15-notes.md
 │
+├── Week 4 - JavaScript To-Do/
+│   ├── index.html
+│   │
+│   ├── images/
+│   │   ├── day-16-todo-app-empty.png
+│   │   ├── day-16-todo-app-task-added.png
+│   │   ├── day-16-todo-app-task-deleted.png
+│   │   └── day-16-todo-app-task-edited.png
+│   │
+│   └── notes/
+│       └── day-16-notes.md
+│
 └── README.md
 
 
@@ -205,6 +220,15 @@ Running the Interactive Grade Calculator
 3. Enter multiple grades separated by commas.
 4. Click the Calculate Results button.
 5. View the student’s grades, total, average, and classification.
+
+Running the JavaScript To-Do List Application
+
+1. Open the Week 4 - JavaScript To-Do folder.
+2. Open index.html in Google Chrome.
+3. Enter a task in the input field.
+4. Click the Add Task button to add the task.
+5. Use the Edit button to update a task.
+6. Use the Delete button to remove a task.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -325,10 +349,28 @@ Running the Interactive Grade Calculator
 ![Day 15 - Grade Above Maximum](<Week 3 - JavaScript/images/day-15-grade-above-maximum.png>)
 
 ![Day 15 - Final Result](<Week 3 - JavaScript/images/day-15-final-result.png>)
+
+### Day 16 - JavaScript To-Do List
+
+**Empty State**
+
+![Day 16 - Empty To-Do List](<Week 4 - JavaScript To-Do/images/day-16-todo-app-empty.png>)
+
+**Task Added**
+
+![Day 16 - Task Added](<Week 4 - JavaScript To-Do/images/day-16-todo-app-task-added.png>)
+
+**Task Edited**
+
+![Day 16 - Task Edited](<Week 4 - JavaScript To-Do/images/day-16-todo-app-task-edited.png>)
+
+**Task Deleted**
+
+![Day 16 - Task Deleted](<Week 4 - JavaScript To-Do/images/day-16-todo-app-task-deleted.png>)
+
+
 # 6. Known Limitations
 NO Known limitation at this stage.
-
-
 
 
 
@@ -599,3 +641,14 @@ Test Case 6:
 Result:
 
 The Interactive Grade Calculator worked successfully. The tested cases produced the expected results, and invalid inputs were handled using validation messages.
+
+### Day 16 - DOM Updates
+
+* Practiced selecting and updating HTML elements using JavaScript.
+* Used document.createElement() to create HTML elements dynamically.
+* Used appendChild() to add elements to the webpage.
+* Practiced handling button clicks and keyboard events using addEventListener().
+* Built a JavaScript To-Do List application.
+* Added functionality to add, edit, and delete tasks dynamically.
+* Used arrays to store and manage tasks.
+* Tested adding, editing, and deleting tasks successfully.
