@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #263238;
+            margin-bottom: 25px;
+        }
+
+        form {
+            display: flex;
+            gap: 10px;
+        }
+
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            border: none;
+            padding: 11px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .add-button {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .edit-button {
+            background-color: #f0ad4e;
+            color: white;
+        }
+
+        .delete-button {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        .message {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .error {
+            color: #dc3545;
+        }
+
+        .success {
+            color: #198754;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 25px;
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 12px;
+            margin-bottom: 10px;
+            background-color: #f1f3f5;
+            border-radius: 6px;
+            overflow-wrap: anywhere;
+        }
+
+        .task-text {
+            flex: 1;
+        }
+
+        .task-actions {
+            display: flex;
+            gap: 6px;
+        }
+
+        .empty-message {
+            text-align: center;
+            color: #777;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 420px) {
+            .container {
+                padding: 20px;
+            }
+
+            form {
+                flex-direction: column;
+            }
+
+            li {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>My To-Do List</h1>
+
+        <form id="taskForm" novalidate>
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task"
+                maxlength="50"
+            >
+
+            <button type="submit" class="add-button">
+                Add Task
+            </button>
+        </form>
+
+        <p id="message" class="message" aria-live="polite"></p>
+
+        <ul id="taskList"></ul>
+
+        <p id="emptyMessage" class="empty-message">
+            No tasks yet. Add your first task!
+        </p>
+    </div>
+
+    <script>
+        const taskForm = document.getElementById("taskForm");
+        const taskInput = document.getElementById("taskInput");
+        const taskList = document.getElementById("taskList");
+        const message = document.getElementById("message");
+        const emptyMessage = document.getElementById("emptyMessage");
+
+        const STORAGE_KEY = "todoTasks";
+
+        // Load tasks from Local Storage
+        function loadTasks() {
+            const savedTasks = localStorage.getItem(STORAGE_KEY);
+
+            if (savedTasks === null) {
+                return [];
+            }
+
+            try {
+                const parsedTasks = JSON.parse(savedTasks);
+
+                if (Array.isArray(parsedTasks)) {
+                    return parsedTasks.filter(
+                        task => typeof task === "string"
+                    );
+                }
+
+                return [];
+            } catch (error) {
+                console.error("Could not load saved tasks:", error);
+                return [];
+            }
+        }
+
+        // Save tasks to Local Storage as JSON
+        function saveTasks() {
+            const tasksJSON = JSON.stringify(tasks);
+            localStorage.setItem(STORAGE_KEY, tasksJSON);
+        }
+
+        // Initialize tasks from saved data
+        let tasks = loadTasks();
+
+        function showMessage(text, type) {
+            message.textContent = text;
+            message.className = "message " + type;
+        }
+
+        function validateTask(task) {
+            if (task === "") {
+                return "Please enter a task.";
+            }
+
+            if (task.length < 3) {
+                return "Task must contain at least 3 characters.";
+            }
+
+            if (task.length > 50) {
+                return "Task must not exceed 50 characters.";
+            }
+
+            return "";
+        }
+
+        function displayTasks() {
+            taskList.innerHTML = "";
+
+            emptyMessage.style.display =
+                tasks.length === 0 ? "block" : "none";
+
+            tasks.forEach((task, index) => {
+                const listItem = document.createElement("li");
+
+                const taskText = document.createElement("span");
+                taskText.className = "task-text";
+                taskText.textContent = task;
+
+                const actions = document.createElement("div");
+                actions.className = "task-actions";
+
+                const editButton = document.createElement("button");
+                editButton.textContent = "Edit";
+                editButton.className = "edit-button";
+
+                editButton.addEventListener("click", function () {
+                    editTask(index);
+                });
+
+                const deleteButton = document.createElement("button");
+                deleteButton.textContent = "Delete";
+                deleteButton.className = "delete-button";
+
+                deleteButton.addEventListener("click", function () {
+                    deleteTask(index);
+                });
+
+                actions.appendChild(editButton);
+                actions.appendChild(deleteButton);
+
+                listItem.appendChild(taskText);
+                listItem.appendChild(actions);
+
+                taskList.appendChild(listItem);
+            });
+        }
+
+        taskForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const newTask = taskInput.value.trim();
+            const errorMessage = validateTask(newTask);
+
+            if (errorMessage !== "") {
+                showMessage(errorMessage, "error");
+                return;
+            }
+
+            tasks.push(newTask);
+
+            saveTasks();
+            displayTasks();
+
+            taskInput.value = "";
+
+            showMessage("Task added successfully!", "success");
+        });
+
+        function editTask(index) {
+            const updatedTask = prompt(
+                "Edit your task:",
+                tasks[index]
+            );
+
+            if (updatedTask === null) {
+                return;
+            }
+
+            const trimmedTask = updatedTask.trim();
+            const errorMessage = validateTask(trimmedTask);
+
+            if (errorMessage !== "") {
+                showMessage(errorMessage, "error");
+                return;
+            }
+
+            tasks[index] = trimmedTask;
+
+            saveTasks();
+            displayTasks();
+
+            showMessage("Task updated successfully!", "success");
+        }
+
+        function deleteTask(index) {
+            const confirmed = confirm(
+                "Are you sure you want to delete this task?"
+            );
+
+            if (!confirmed) {
+                return;
+            }
+
+            tasks.splice(index, 1);
+
+            saveTasks();
+            displayTasks();
+
+            showMessage("Task deleted successfully!", "success");
+        }
+
+        // Display saved tasks when the page opens
+        displayTasks();
+    </script>
+
+</body>
+</html>

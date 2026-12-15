@@ -23,6 +23,18 @@ In Day 14, I practiced JavaScript Functions and Objects by building an interacti
 In Day 15, I practiced DOM manipulation and event handling by building an Interactive Grade Calculator. The application allows users to enter a student’s name and multiple grades, validates the input, and dynamically displays the total, average, and grade classification.
 
 
+TaskKeeper is a JavaScript To-Do application built as part of Week 4 of the Full-Stack Java learning roadmap.
+
+The application allows users to:
+- Add, edit, and delete tasks.
+- Mark tasks as completed or active.
+- Filter tasks by All, Active, and Completed status.
+- Validate task inputs and display helpful messages.
+- Save tasks using Local Storage and JSON.
+- Load suggested tasks from an external API using Fetch and async/await.
+
+The project demonstrates DOM manipulation, event handling, modern JavaScript features, array methods, and API integration.
+
 # 2. Technologies Used
 
 * HTML5
@@ -45,7 +57,6 @@ week-1-html-portfolio/
 │   ├── trainee-directory.html
 │   ├── registration-form.html
 │   ├── README.md
-│   │
 │   ├── images/
 │   │   ├── day-01-page.png
 │   │   ├── day-02-personal-page.png
@@ -53,7 +64,6 @@ week-1-html-portfolio/
 │   │   ├── day-04-registration-form.png
 │   │   ├── day-05-portfolio.png
 │   │   └── developer-avatar.png
-│   │
 │   └── notes/
 │       ├── day-01-notes.md
 │       ├── day-02-notes.md
@@ -66,7 +76,6 @@ week-1-html-portfolio/
 │   ├── flexbox.html
 │   ├── grid-gallery.html
 │   ├── style.css
-│   │
 │   ├── images/
 │   │   ├── day-06-personal-page.png
 │   │   ├── day-06-registration-form.png
@@ -91,7 +100,6 @@ week-1-html-portfolio/
 │   │   ├── image4.jpg
 │   │   ├── image5.jpg
 │   │   └── image6.jpg
-│   │
 │   └── notes/
 │       ├── day-06-notes.md
 │       ├── day-07-notes.md
@@ -105,7 +113,6 @@ week-1-html-portfolio/
 │   ├── grade-statistics.html
 │   ├── student-functions.html
 │   ├── grade-calculator.html
-│   │
 │   ├── images/
 │   │   ├── day-11-calculator.png
 │   │   ├── day-11-addition.png
@@ -125,7 +132,6 @@ week-1-html-portfolio/
 │   │   ├── day-15-non-numeric-grades.png
 │   │   ├── day-15-grade-above-maximum.png
 │   │   └── day-15-final-result.png
-│   │
 │   └── notes/
 │       ├── day-11-notes.md
 │       ├── day-12-notes.md
@@ -133,8 +139,35 @@ week-1-html-portfolio/
 │       ├── day-14-notes.md
 │       └── day-15-notes.md
 │
+├── Week 4 - JavaScript To-Do/
+│   ├── index.html
+│   ├── day-17-todo-validation.html
+│   ├── day-18-todo-local-storage.html
+│   ├── day-19-modern-javascript.html
+│   ├── images/
+│   │   ├── day-16-todo-app-empty.png
+│   │   ├── day-16-todo-app-task-added.png
+│   │   ├── day-16-todo-app-task-edited.png
+│   │   ├── day-16-todo-app-task-deleted.png
+│   │   ├── day-17-test-1-empty-input.png
+│   │   ├── day-17-test-2-short-input.png
+│   │   ├── day-17-test-3-valid-task.png
+│   │   ├── day-17-test-4-invalid-edit.png
+│   │   ├── day-17-test-5-delete-task.png
+│   │   ├── taskkeeper-task-persistence.png
+│   │   ├── day-19-test-1-add-task.png
+│   │   ├── day-19-test-2-complete-active-filter.png
+│   │   ├── day-19-test-3-edit-task.png
+│   │   ├── day-19-test-4-undo-active-filter.png
+│   │   ├── day-19-test-5-delete-task.png
+│   │   └── day-19-test-6-fetch-suggestions.png
+│   └── notes/
+│       ├── day-16-notes.md
+│       ├── day-17-notes.md
+│       ├── day-18-notes.md
+│       └── day-19-notes.md
+│
 └── README.md
-
 
     
 # 4. Setup & Run Instructions
@@ -205,6 +238,43 @@ Running the Interactive Grade Calculator
 3. Enter multiple grades separated by commas.
 4. Click the Calculate Results button.
 5. View the student’s grades, total, average, and classification.
+
+Running the JavaScript To-Do List Application
+
+1. Open the Week 4 - JavaScript To-Do folder.
+2. Open index.html in Google Chrome.
+3. Enter a task in the input field.
+4. Click the Add Task button to add the task.
+5. Use the Edit button to update a task.
+6. Use the Delete button to remove a task.
+
+Running the To-Do List Validation Application
+
+1. Open the Week 4 - JavaScript To-Do folder.
+2. Open day-17-todo-validation.html in Google Chrome.
+3. Try submitting an empty task.
+4. Enter a task shorter than 3 characters to test validation.
+5. Enter a valid task to add it to the list.
+6. Use the Edit button to update a task.
+7. Use the Delete button to remove a task.
+8. Check the validation and success messages.
+
+1. Clone or download this repository.
+2. Open the `Week 4 - JavaScript To-Do` folder.
+3. Open the HTML file for the day you want to run:
+   - `index.html` – Day 16: DOM Updates
+   - `day-17-todo-validation.html` – Day 17: Forms and Validation
+   - `day-18-todo-local-storage.html` – Day 18: Local Storage and JSON
+4. Open the selected HTML file in your web browser
+
+## day -19
+
+1. Open the `Week 4 - JavaScript To-Do` folder.
+2. Open `day-19-modern-javascript.html`.
+3. Open the file in your web browser.
+4. Make sure you have an internet connection to load suggested tasks from the JSONPlaceholder API.
+
+No additional dependencies or installations are required.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -325,10 +395,67 @@ Running the Interactive Grade Calculator
 ![Day 15 - Grade Above Maximum](<Week 3 - JavaScript/images/day-15-grade-above-maximum.png>)
 
 ![Day 15 - Final Result](<Week 3 - JavaScript/images/day-15-final-result.png>)
+
+### Day 16 - JavaScript To-Do List
+
+**Empty State**
+
+![Day 16 - Empty To-Do List](<Week 4 - JavaScript To-Do/images/day-16-todo-app-empty.png>)
+
+**Task Added**
+
+![Day 16 - Task Added](<Week 4 - JavaScript To-Do/images/day-16-todo-app-task-added.png>)
+
+**Task Edited**
+
+![Day 16 - Task Edited](<Week 4 - JavaScript To-Do/images/day-16-todo-app-task-edited.png>)
+
+**Task Deleted**
+
+![Day 16 - Task Deleted](<Week 4 - JavaScript To-Do/images/day-16-todo-app-task-deleted.png>)
+
+### Day 17 - Forms and Validation
+
+**Empty Input Validation**
+
+![Day 17 - Empty Input](<Week 4 - JavaScript To-Do/images/day-17-test-1-empty-input.png>)
+
+**Short Input Validation**
+
+![Day 17 - Short Input](<Week 4 - JavaScript To-Do/images/day-17-test-2-short-input.png>)
+
+**Valid Task**
+
+![Day 17 - Valid Task](<Week 4 - JavaScript To-Do/images/day-17-test-3-valid-task.png>)
+
+**Invalid Task Edit**
+
+![Day 17 - Invalid Edit](<Week 4 - JavaScript To-Do/images/day-17-test-4-invalid-edit.png>)
+
+**Delete Task**
+
+![Day 17 - Delete Task](<Week 4 - JavaScript To-Do/images/day-17-test-5-delete-task.png>)
+
+### Day 18 – Local Storage and JSON
+![Task Persistence](images/taskkeeper-task-persistence.png)
+
+### Day 19 – Modern JavaScript
+
+![Add Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-1-add-task.png)
+
+![Complete and Active Filter](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-2-complete-active-filter.png)
+
+![Edit Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-3-edit-task.png)
+
+![Undo and Active Filter](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-4-undo-active-filter.png)
+
+![Delete Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-5-delete-task.png)
+
+![Fetch Suggestions](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-6-fetch-suggestions.png)
+
+
 # 6. Known Limitations
 NO Known limitation at this stage.
-
-
 
 
 
@@ -599,3 +726,76 @@ Test Case 6:
 Result:
 
 The Interactive Grade Calculator worked successfully. The tested cases produced the expected results, and invalid inputs were handled using validation messages.
+
+### Day 16 - DOM Updates
+
+* Practiced selecting and updating HTML elements using JavaScript.
+* Used document.createElement() to create HTML elements dynamically.
+* Used appendChild() to add elements to the webpage.
+* Practiced handling button clicks and keyboard events using addEventListener().
+* Built a JavaScript To-Do List application.
+* Added functionality to add, edit, and delete tasks dynamically.
+* Used arrays to store and manage tasks.
+* Tested adding, editing, and deleting tasks successfully.
+
+### Day 17 - Forms and Validation
+
+* Practiced validating form input using JavaScript.
+* Used preventDefault() to prevent invalid form submissions.
+* Used trim() to remove extra spaces from user input.
+* Added validation to reject empty tasks.
+* Required tasks to contain at least 3 characters.
+* Set a maximum task length of 50 characters.
+* Displayed useful error and success messages.
+* Applied validation when adding and editing tasks.
+* Tested empty input, short input, valid tasks, invalid edits, and task deletion.
+
+**Testing:**
+
+Test Case 1:
+- Input: Empty task
+- Expected Result: Display an error message.
+- Actual Result: "Please enter a task."
+- Status: Passed
+
+Test Case 2:
+- Input: Hi
+- Expected Result: Reject the task because it contains fewer than 3 characters.
+- Actual Result: "Task must contain at least 3 characters."
+- Status: Passed
+
+Test Case 3:
+- Input: Study JavaScript
+- Expected Result: Add the task successfully.
+- Actual Result: Task added successfully.
+- Status: Passed
+
+Test Case 4:
+- Action: Edit a task using "Hi".
+- Expected Result: Reject the invalid updated task.
+- Actual Result: Validation error message displayed.
+- Status: Passed
+
+Test Case 5:
+- Action: Delete a task and confirm the deletion.
+- Expected Result: Remove the selected task.
+- Actual Result: Task deleted successfully.
+- Status: Passed
+
+**Result:**
+
+The To-Do List Validation application worked successfully. All five tested cases produced the expected results.
+
+### Day 18 – Local Storage and JSON
+- Built a To-Do List application with Local Storage.
+- Practiced saving and retrieving tasks using `localStorage`.
+- Used `JSON.stringify()` and `JSON.parse()` to store and retrieve task data.
+- Tested adding, editing, and deleting tasks to verify that changes persist after refreshing the page.
+- Completed three test cases successfully.
+
+### Day 19 – Modern JavaScript
+- Practiced map(), filter(), and arrow functions.
+- Used async/await and fetch() to retrieve API data.
+- Added task editing and improved task filters.
+- Used JSON and Local Storage to persist tasks.
+- Completed six test cases successfully.
