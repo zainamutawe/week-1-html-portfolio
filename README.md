@@ -26,6 +26,18 @@ In Day 16, I practiced DOM updates by building a JavaScript To-Do List applicati
 
 In Day 17, I practiced JavaScript forms and validation by improving my To-Do List application. I added input validation to reject empty tasks, tasks shorter than 3 characters, and tasks longer than 50 characters. I also added clear error and success messages and validated task updates when editing existing tasks.
 
+TaskKeeper is a JavaScript To-Do List application that allows users to manage their daily tasks.
+
+The application allows users to:
+- Add new tasks.
+- Edit existing tasks.
+- Delete tasks.
+- Validate task input and display useful feedback messages.
+- Save tasks using Local Storage.
+- Keep tasks saved after refreshing the page.
+
+This project demonstrates JavaScript fundamentals, DOM manipulation, event handling, form validation, and data persistence using JSON and Local Storage.
+
 
 # 2. Technologies Used
 
@@ -134,6 +146,7 @@ week-1-html-portfolio/
 ├── Week 4 - JavaScript To-Do/
 │   ├── index.html
 │   ├── day-17-todo-validation.html
+│   ├── day-18-todo-local-storage.html
 │   ├── images/
 │   │   ├── day-16-todo-app-empty.png
 │   │   ├── day-16-todo-app-task-added.png
@@ -143,10 +156,12 @@ week-1-html-portfolio/
 │   │   ├── day-17-test-2-short-input.png
 │   │   ├── day-17-test-3-valid-task.png
 │   │   ├── day-17-test-4-invalid-edit.png
-│   │   └── day-17-test-5-delete-task.png
+│   │   ├── day-17-test-5-delete-task.png
+│   │   └── taskkeeper-task-persistence.png
 │   └── notes/
 │       ├── day-16-notes.md
-│       └── day-17-notes.md
+│       ├── day-17-notes.md
+│       └── day-18-notes.md
 │
 └── README.md
 
@@ -239,6 +254,14 @@ Running the To-Do List Validation Application
 6. Use the Edit button to update a task.
 7. Use the Delete button to remove a task.
 8. Check the validation and success messages.
+
+1. Clone or download this repository.
+2. Open the `Week 4 - JavaScript To-Do` folder.
+3. Open the HTML file for the day you want to run:
+   - `index.html` – Day 16: DOM Updates
+   - `day-17-todo-validation.html` – Day 17: Forms and Validation
+   - `day-18-todo-local-storage.html` – Day 18: Local Storage and JSON
+4. Open the selected HTML file in your web browser
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -399,6 +422,9 @@ Running the To-Do List Validation Application
 **Delete Task**
 
 ![Day 17 - Delete Task](<Week 4 - JavaScript To-Do/images/day-17-test-5-delete-task.png>)
+
+### Day 18 – Local Storage and JSON
+![Task Persistence](images/taskkeeper-task-persistence.png)
 
 
 # 6. Known Limitations
@@ -732,3 +758,10 @@ Test Case 5:
 **Result:**
 
 The To-Do List Validation application worked successfully. All five tested cases produced the expected results.
+
+### Day 18 – Local Storage and JSON
+- Built a To-Do List application with Local Storage.
+- Practiced saving and retrieving tasks using `localStorage`.
+- Used `JSON.stringify()` and `JSON.parse()` to store and retrieve task data.
+- Tested adding, editing, and deleting tasks to verify that changes persist after refreshing the page.
+- Completed three test cases successfully.
