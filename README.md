@@ -6,7 +6,7 @@
 
 This project is part of my Full Stack Java learning journey.
 
-It documents my progress in learning HTML, CSS, and JavaScript through practical projects and exercises.
+It documents my progress in learning HTML, CSS, JavaScript, and Java through practical projects and exercises.
 
 The project started with building a three-page portfolio website and practicing web development fundamentals.
 
@@ -22,32 +22,47 @@ In Day 14, I practiced JavaScript Functions and Objects by building an interacti
 
 In Day 15, I practiced DOM manipulation and event handling by building an Interactive Grade Calculator. The application allows users to enter a student’s name and multiple grades, validates the input, and dynamically displays the total, average, and grade classification.
 
-
 TaskKeeper is a JavaScript To-Do application built as part of Week 4 of the Full-Stack Java learning roadmap.
 
 The application allows users to:
-- Add, edit, and delete tasks.
-- Mark tasks as completed or active.
-- Filter tasks by All, Active, and Completed status.
-- Validate task inputs and display helpful messages.
-- Save tasks using Local Storage and JSON.
-- Load suggested tasks from an external API using Fetch and async/await.
+
+* Add, edit, and delete tasks.
+* Mark tasks as completed or active.
+* Filter tasks by All, Active, and Completed status.
+* Validate task inputs and display helpful messages.
+* Save tasks using Local Storage and JSON.
+* Load suggested tasks from an external API using Fetch and async/await.
 
 The project demonstrates DOM manipulation, event handling, modern JavaScript features, array methods, and API integration.
 
+In Week 5, I started learning Java fundamentals using JDK 21 and IntelliJ IDEA.
+
+On Day 21, I set up the Java development environment and created my first Java program, HelloWorld.java. I practiced Java class structure, the main method, and printing output using System.out.println(). I successfully ran the program and verified the output in IntelliJ IDEA.
+
+
+
+
 # 2. Technologies Used
+
+2. Technologies Used
 
 * HTML5
 * CSS3
+* JavaScript
+* Java
+* JDK 21
+* IntelliJ IDEA
 * Visual Studio Code
 * Google Chrome
-* Git 
+* Git
 * GitHub
-* JavaScript
+* GitHub Desktop
 
 
 
 # 3. Project Structure
+
+3. Project Structure
 
 week-1-html-portfolio/
 │
@@ -167,17 +182,27 @@ week-1-html-portfolio/
 │       ├── day-18-notes.md
 │       └── day-19-notes.md
 │
+├── Week 5 - Java Fundamentals/
+│   ├── HelloWorld.java
+│   ├── images/
+│   │   └── day-21-hello-world.png
+│   └── notes/
+│       └── day-21-notes.md
+│
 └── README.md
+
 
     
 # 4. Setup & Run Instructions
 
 
+4. Setup & Run Instructions
+
 Opening the Project
 
-1. Open the main project folder in Visual Studio Code.
+1. Open the main project folder in Visual Studio Code or IntelliJ IDEA, depending on the project.
 2. Navigate to the weekly folder containing the project you want to run.
-3. Open the selected HTML file in Google Chrome.
+3. Open the selected HTML file in Google Chrome, or run the Java program using IntelliJ IDEA.
 
 Running the HTML Portfolio
 
@@ -259,22 +284,40 @@ Running the To-Do List Validation Application
 7. Use the Delete button to remove a task.
 8. Check the validation and success messages.
 
+Running the Other Week 4 JavaScript Projects
+
 1. Clone or download this repository.
-2. Open the `Week 4 - JavaScript To-Do` folder.
+2. Open the Week 4 - JavaScript To-Do folder.
 3. Open the HTML file for the day you want to run:
-   - `index.html` – Day 16: DOM Updates
-   - `day-17-todo-validation.html` – Day 17: Forms and Validation
-   - `day-18-todo-local-storage.html` – Day 18: Local Storage and JSON
-4. Open the selected HTML file in your web browser
+    * index.html – Day 16: DOM Updates
+    * day-17-todo-validation.html – Day 17: Forms and Validation
+    * day-18-todo-local-storage.html – Day 18: Local Storage and JSON
+4. Open the selected HTML file in your web browser.
 
-## day -19
+Day 19 – Modern JavaScript
 
-1. Open the `Week 4 - JavaScript To-Do` folder.
-2. Open `day-19-modern-javascript.html`.
+1. Open the Week 4 - JavaScript To-Do folder.
+2. Open day-19-modern-javascript.html.
 3. Open the file in your web browser.
 4. Make sure you have an internet connection to load suggested tasks from the JSONPlaceholder API.
 
-No additional dependencies or installations are required.
+Running the Java Hello World Program
+
+1. Make sure JDK 21 is installed on your computer.
+2. Open the main project folder in IntelliJ IDEA.
+3. Navigate to the Week 5 - Java Fundamentals folder.
+4. Open HelloWorld.java.
+5. Click the green Run icon next to the main method.
+6. Check the Run console for the following output:
+
+Hello, World!
+I am learning Java!
+
+Dependencies
+
+* HTML, CSS, and JavaScript projects can be opened directly in Google Chrome.
+* Java projects require JDK 21 and IntelliJ IDEA.
+* No additional dependencies or installations are required for the projects completed so far.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -452,6 +495,11 @@ No additional dependencies or installations are required.
 ![Delete Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-5-delete-task.png)
 
 ![Fetch Suggestions](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-6-fetch-suggestions.png)
+
+### Day 21 – Java Setup and Syntax
+
+![Day 21 – Java Hello World](<Week 5 - Java Fundamentals/images/day-21-hello-world.png>)
+
 
 
 # 6. Known Limitations
@@ -799,3 +847,13 @@ The To-Do List Validation application worked successfully. All five tested cases
 - Added task editing and improved task filters.
 - Used JSON and Local Storage to persist tasks.
 - Completed six test cases successfully.
+
+
+### Day 21 – Java Setup and Syntax
+
+- Installed and configured JDK 21.
+- Installed and configured IntelliJ IDEA.
+- Created and ran my first Java program (`HelloWorld.java`).
+- Learned the basic Java class structure and the `main` method.
+- Used `System.out.println()` to display messages in the console.
+- Verified the program output successfully.
