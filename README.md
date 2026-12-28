@@ -39,7 +39,7 @@ In Week 5, I started learning Java fundamentals using JDK 21 and IntelliJ IDEA.
 
 On Day 21, I set up the Java development environment and created my first Java program, HelloWorld.java. I practiced Java class structure, the main method, and printing output using System.out.println(). I successfully ran the program and verified the output in IntelliJ IDEA.
 
-
+On Day 22, I practiced Java data types and arithmetic operators by building a Simple Invoice Calculator. The application reads the item name, unit price, quantity, discount, and tax, then displays the subtotal, discount, tax, and total.
 
 
 # 2. Technologies Used
@@ -62,29 +62,27 @@ On Day 21, I set up the Java development environment and created my first Java p
 
 # 3. Project Structure
 
-3. Project Structure
-
+```
 week-1-html-portfolio/
 │
-├── Week 1 - HTML/
-│   ├── index.html
-│   ├── personal-page.html
-│   ├── trainee-directory.html
-│   ├── registration-form.html
-│   ├── README.md
-│   ├── images/
-│   │   ├── day-01-page.png
-│   │   ├── day-02-personal-page.png
-│   │   ├── day-03-trainee-directory.png
-│   │   ├── day-04-registration-form.png
-│   │   ├── day-05-portfolio.png
-│   │   └── developer-avatar.png
-│   └── notes/
-│       ├── day-01-notes.md
-│       ├── day-02-notes.md
-│       ├── day-03-notes.md
-│       ├── day-04-notes.md
-│       └── day-05-notes.md
+├── index.html
+├── personal-page.html
+├── trainee-directory.html
+├── registration-form.html
+├── README.md
+├── images/
+│   ├── day-01-page.png
+│   ├── day-02-personal-page.png
+│   ├── day-03-trainee-directory.png
+│   ├── day-04-registration-form.png
+│   ├── day-05-portfolio.png
+│   └── developer-avatar.png
+├── notes/
+│   ├── day-01-notes.md
+│   ├── day-02-notes.md
+│   ├── day-03-notes.md
+│   ├── day-04-notes.md
+│   └── day-05-notes.md
 │
 ├── Week 2 - CSS/
 │   ├── reusable-cards.html
@@ -182,21 +180,23 @@ week-1-html-portfolio/
 │       ├── day-18-notes.md
 │       └── day-19-notes.md
 │
-├── Week 5 - Java Fundamentals/
-│   ├── HelloWorld.java
-│   ├── images/
-│   │   └── day-21-hello-world.png
-│   └── notes/
-│       └── day-21-notes.md
-│
-└── README.md
+└── week5-java/
+    ├── .gitignore
+    ├── src/
+    │   ├── HelloWorld.java
+    │   └── InvoiceCalculator.java
+    ├── images/
+    │   ├── day-21-hello-world.png
+    │   ├── day-22-invoice-calculator1.png
+    │   └── day-22-invoice-calculator2.png
+    └── notes/
+        ├── day-21-notes.md
+        └── day-22-notes.md
+```
 
 
-    
-# 4. Setup & Run Instructions
 
-
-4. Setup & Run Instructions
+## 4. Setup & Run Instructions
 
 Opening the Project
 
@@ -318,6 +318,14 @@ Dependencies
 * HTML, CSS, and JavaScript projects can be opened directly in Google Chrome.
 * Java projects require JDK 21 and IntelliJ IDEA.
 * No additional dependencies or installations are required for the projects completed so far.
+
+Running the Java Invoice Calculator (Day 22)
+
+1. Make sure JDK 21 is installed.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/InvoiceCalculator.java.
+4. Click the green Run icon next to the main method.
+5. Enter the item name, unit price, quantity, discount, and tax in the Run console.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -480,7 +488,7 @@ Dependencies
 ![Day 17 - Delete Task](<Week 4 - JavaScript To-Do/images/day-17-test-5-delete-task.png>)
 
 ### Day 18 – Local Storage and JSON
-![Task Persistence](images/taskkeeper-task-persistence.png)
+![Day 18 - Local Storage and JSON](Week%204%20-%20JavaScript%20To-Do/images/day-18-test-1-task-persistence.png)
 
 ### Day 19 – Modern JavaScript
 
@@ -499,6 +507,13 @@ Dependencies
 ### Day 21 – Java Setup and Syntax
 
 ![Day 21 – Java Hello World](<Week 5 - Java Fundamentals/images/day-21-hello-world.png>)
+
+
+### Day 22 – Types and Operators
+
+![Day 22 - invoice-calculator.png](week5-java/images/day-22-invoice-calculator.png)
+
+![Day 22 - Test 2](week5-java/images/day-22-invoice-calculator2.png)
 
 
 
@@ -857,3 +872,16 @@ The To-Do List Validation application worked successfully. All five tested cases
 - Learned the basic Java class structure and the `main` method.
 - Used `System.out.println()` to display messages in the console.
 - Verified the program output successfully.
+
+### Day 22 – Types and Operators
+
+* Used String, int, and double data types.
+* Used arithmetic operators to calculate subtotal, discount, tax, and total.
+* Read user input using Scanner.
+* Formatted output to two decimal places using printf().
+* Built a Simple Invoice Calculator.
+
+# Testing:
+
+* Test Case 1: Notebook, 2.5 × 4, discount 10%, tax 16%. Total: 10.44 JOD. Status: Passed
+* Test Case 2: Mouse, 12.75 × 2, discount 0%, tax 16%. Total: 29.58 JOD. Status: Passed
