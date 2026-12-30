@@ -47,6 +47,9 @@ On Day 23, I practiced Java conditions and loops by building a Number Guessing G
 On Day 24, I practiced Java Methods and Arrays by building a Student Grade Statistics application. The program allows users to enter the number of students and their grades, then calculates the total, average, highest, and lowest grades using reusable methods and arrays. It also validates grades to ensure they are between 0 and 100.
 
 
+On Day 25, I practiced Java Strings and debugging by building a Text Analyzer application. The program analyzes user input by counting characters, words, letters, vowels, consonants, digits, spaces, and special characters. It also validates input and handles empty or whitespace-only entries.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -66,6 +69,8 @@ On Day 24, I practiced Java Methods and Arrays by building a Student Grade Stati
 
 
 # 3. Project Structure
+
+3. Project Structure
 
 week-1-html-portfolio/
 │
@@ -199,7 +204,8 @@ week-1-html-portfolio/
     │   ├── HelloWorld.java
     │   ├── InvoiceCalculator.java
     │   ├── NumberGuessingGame.java
-    │   └── StudentGradeStatistics.java
+    │   ├── StudentGradeStatistics.java
+    │   └── TextAnalyzer.java
     │
     ├── images/
     │   ├── day-21-hello-world.png
@@ -209,14 +215,17 @@ week-1-html-portfolio/
     │   ├── day-23-test-2.png
     │   ├── day-23-test-3.png
     │   ├── day-24-test-1.png
-    │   └── day-24-test-2.png
+    │   ├── day-24-test-2.png
+    │   ├── day-25-test-1.png
+    │   ├── day-25-test-2.png
+    │   └── day-25-test-3.png
     │
     └── notes/
         ├── day-21-notes.md
         ├── day-22-notes.md
         ├── day-23-notes.md
-        └── day-24-notes.md
-
+        ├── day-24-notes.md
+        └── day-25-notes.md
 
 
 ## 4. Setup & Run Instructions
@@ -369,6 +378,15 @@ Running the Java Student Grade Statistics Program (Day 24)
 5. Enter the number of students in the Run console.
 6. Enter each student’s grade when prompted.
 7. Check the displayed total, average, highest, and lowest grades.
+
+Running the Java Text Analyzer (Day 25)
+
+1. Make sure JDK 21 is installed.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/TextAnalyzer.java.
+4. Click the green Run icon next to the main method.
+5. Enter text in the Run console.
+6. Check the displayed text analysis results.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -577,6 +595,14 @@ Running the Java Student Grade Statistics Program (Day 24)
 **Test 2 – Student Grade Statistics**
 
 ![Day 24 - Test 2](week5-java/images/day-24-test-2.png)
+
+### Day 25 – Strings and Debugging
+
+![Day 25 - Test 1](week5-java/images/day-25-test-1.png)
+
+![Day 25 - Test 2](week5-java/images/day-25-test-2.png)
+
+![Day 25 - Test 3](week5-java/images/day-25-test-3.png)
 
 
 
@@ -981,7 +1007,7 @@ Test Case 3:
 The Number Guessing Game worked successfully. All tested cases produced the expected results, and the program finished successfully with exit code 0.
 
 
-Day 24 – Methods and Arrays
+### Day 24 – Methods and Arrays
 
 * Practiced creating and using methods in Java.
 * Learned how to declare and work with arrays.
@@ -1018,3 +1044,22 @@ Test Case 2:
 Result:
 
 The Student Grade Statistics application worked successfully. Both test cases produced the expected results, and the program finished successfully with exit code 0.
+
+### Day 25 – Strings and Debugging
+
+* Practiced working with Java Strings and String methods.
+* Used loops and conditional statements to analyze text.
+* Counted characters, words, letters, vowels, consonants, digits, spaces, and special characters.
+* Added input validation to reject empty and whitespace-only input.
+* Built a Text Analyzer application.
+
+Testing:
+
+* Test Case 1: Normal text input – Passed.
+* Test Case 2: Empty input – Passed.
+* Test Case 3: Mixed text input – Passed.
+* Additional Test: Whitespace-only input – Passed.
+
+Result:
+
+The Text Analyzer application worked successfully. All tested cases passed.
