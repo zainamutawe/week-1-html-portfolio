@@ -44,6 +44,9 @@ On Day 22, I practiced Java data types and arithmetic operators by building a Si
 On Day 23, I practiced Java conditions and loops by building a Number Guessing Game using Scanner. The program generates a random number between 1 and 100 and allows the user to enter guesses until the correct number is found. It uses a while loop and conditional statements to display whether each guess is too low or too high.
 
 
+On Day 24, I practiced Java Methods and Arrays by building a Student Grade Statistics application. The program allows users to enter the number of students and their grades, then calculates the total, average, highest, and lowest grades using reusable methods and arrays. It also validates grades to ensure they are between 0 and 100.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -71,6 +74,7 @@ week-1-html-portfolio/
 ├── trainee-directory.html
 ├── registration-form.html
 ├── README.md
+│
 ├── images/
 │   ├── day-01-page.png
 │   ├── day-02-personal-page.png
@@ -78,6 +82,7 @@ week-1-html-portfolio/
 │   ├── day-04-registration-form.png
 │   ├── day-05-portfolio.png
 │   └── developer-avatar.png
+│
 ├── notes/
 │   ├── day-01-notes.md
 │   ├── day-02-notes.md
@@ -90,6 +95,7 @@ week-1-html-portfolio/
 │   ├── flexbox.html
 │   ├── grid-gallery.html
 │   ├── style.css
+│   │
 │   ├── images/
 │   │   ├── day-06-personal-page.png
 │   │   ├── day-06-registration-form.png
@@ -114,6 +120,7 @@ week-1-html-portfolio/
 │   │   ├── image4.jpg
 │   │   ├── image5.jpg
 │   │   └── image6.jpg
+│   │
 │   └── notes/
 │       ├── day-06-notes.md
 │       ├── day-07-notes.md
@@ -127,6 +134,7 @@ week-1-html-portfolio/
 │   ├── grade-statistics.html
 │   ├── student-functions.html
 │   ├── grade-calculator.html
+│   │
 │   ├── images/
 │   │   ├── day-11-calculator.png
 │   │   ├── day-11-addition.png
@@ -146,6 +154,7 @@ week-1-html-portfolio/
 │   │   ├── day-15-non-numeric-grades.png
 │   │   ├── day-15-grade-above-maximum.png
 │   │   └── day-15-final-result.png
+│   │
 │   └── notes/
 │       ├── day-11-notes.md
 │       ├── day-12-notes.md
@@ -158,6 +167,7 @@ week-1-html-portfolio/
 │   ├── day-17-todo-validation.html
 │   ├── day-18-todo-local-storage.html
 │   ├── day-19-modern-javascript.html
+│   │
 │   ├── images/
 │   │   ├── day-16-todo-app-empty.png
 │   │   ├── day-16-todo-app-task-added.png
@@ -175,6 +185,7 @@ week-1-html-portfolio/
 │   │   ├── day-19-test-4-undo-active-filter.png
 │   │   ├── day-19-test-5-delete-task.png
 │   │   └── day-19-test-6-fetch-suggestions.png
+│   │
 │   └── notes/
 │       ├── day-16-notes.md
 │       ├── day-17-notes.md
@@ -183,21 +194,28 @@ week-1-html-portfolio/
 │
 └── week5-java/
     ├── .gitignore
+    │
     ├── src/
     │   ├── HelloWorld.java
     │   ├── InvoiceCalculator.java
-    │   └── NumberGuessingGame.java
+    │   ├── NumberGuessingGame.java
+    │   └── StudentGradeStatistics.java
+    │
     ├── images/
     │   ├── day-21-hello-world.png
     │   ├── day-22-invoice-calculator1.png
     │   ├── day-22-invoice-calculator2.png
     │   ├── day-23-test-1.png
     │   ├── day-23-test-2.png
-    │   └── day-23-test-3.png
+    │   ├── day-23-test-3.png
+    │   ├── day-24-test-1.png
+    │   └── day-24-test-2.png
+    │
     └── notes/
         ├── day-21-notes.md
         ├── day-22-notes.md
-        └── day-23-notes.md
+        ├── day-23-notes.md
+        └── day-24-notes.md
 
 
 
@@ -341,6 +359,16 @@ Running the Java Number Guessing Game (Day 23)
 5. Enter a number between 1 and 100 in the Run console.
 6. Follow the messages to check whether the guess is too low or too high.
 7. Continue guessing until the correct number is entered.
+
+Running the Java Student Grade Statistics Program (Day 24)
+
+1. Make sure JDK 21 is installed on your computer.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/StudentGradeStatistics.java.
+4. Click the green Run icon next to the main method.
+5. Enter the number of students in the Run console.
+6. Enter each student’s grade when prompted.
+7. Check the displayed total, average, highest, and lowest grades.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -538,6 +566,17 @@ Running the Java Number Guessing Game (Day 23)
 ![Day 23 - Test 2](week5-java/images/day-23-test-2.png)
 
 ![Day 23 - Test 3](week5-java/images/day-23-test-3.png)
+
+
+### Day 24 – Methods and Arrays
+
+**Test 1 – Student Grade Statistics**
+
+![Day 24 - Test 1](week5-java/images/day-24-test-1.png)
+
+**Test 2 – Student Grade Statistics**
+
+![Day 24 - Test 2](week5-java/images/day-24-test-2.png)
 
 
 
@@ -940,3 +979,42 @@ Test Case 3:
 **Result:**
 
 The Number Guessing Game worked successfully. All tested cases produced the expected results, and the program finished successfully with exit code 0.
+
+
+Day 24 – Methods and Arrays
+
+* Practiced creating and using methods in Java.
+* Learned how to declare and work with arrays.
+* Used for loops to process student grades.
+* Created reusable methods to calculate grade statistics.
+* Calculated the total and average of student grades.
+* Found the highest and lowest grades using methods.
+* Used Scanner to read user input.
+* Added input validation to ensure grades are between 0 and 100.
+* Built a Student Grade Statistics application.
+
+Testing:
+
+Test Case 1:
+
+* Number of students: 5
+* Grades: 90, 80, 70, 100, 60
+* Total Grades: 400
+* Average Grade: 80.00
+* Highest Grade: 100
+* Lowest Grade: 60
+* Status: Passed
+
+Test Case 2:
+
+* Number of students: 4
+* Grades: 50, 75, 85, 90
+* Total Grades: 300
+* Average Grade: 75.00
+* Highest Grade: 90
+* Lowest Grade: 50
+* Status: Passed
+
+Result:
+
+The Student Grade Statistics application worked successfully. Both test cases produced the expected results, and the program finished successfully with exit code 0.
