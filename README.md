@@ -6,7 +6,7 @@
 
 This project is part of my Full Stack Java learning journey.
 
-It documents my progress in learning HTML, CSS, and JavaScript through practical projects and exercises.
+It documents my progress in learning HTML, CSS, JavaScript, and Java through practical projects and exercises.
 
 The project started with building a three-page portfolio website and practicing web development fundamentals.
 
@@ -22,60 +22,85 @@ In Day 14, I practiced JavaScript Functions and Objects by building an interacti
 
 In Day 15, I practiced DOM manipulation and event handling by building an Interactive Grade Calculator. The application allows users to enter a student’s name and multiple grades, validates the input, and dynamically displays the total, average, and grade classification.
 
-
 TaskKeeper is a JavaScript To-Do application built as part of Week 4 of the Full-Stack Java learning roadmap.
 
 The application allows users to:
-- Add, edit, and delete tasks.
-- Mark tasks as completed or active.
-- Filter tasks by All, Active, and Completed status.
-- Validate task inputs and display helpful messages.
-- Save tasks using Local Storage and JSON.
-- Load suggested tasks from an external API using Fetch and async/await.
+
+* Add, edit, and delete tasks.
+* Mark tasks as completed or active.
+* Filter tasks by All, Active, and Completed status.
+* Validate task inputs and display helpful messages.
+* Save tasks using Local Storage and JSON.
+* Load suggested tasks from an external API using Fetch and async/await.
 
 The project demonstrates DOM manipulation, event handling, modern JavaScript features, array methods, and API integration.
 
+In Week 5, I started learning Java fundamentals using JDK 21 and IntelliJ IDEA.
+
+On Day 21, I set up the Java development environment and created my first Java program, HelloWorld.java. I practiced Java class structure, the main method, and printing output using System.out.println(). I successfully ran the program and verified the output in IntelliJ IDEA.
+
+On Day 22, I practiced Java data types and arithmetic operators by building a Simple Invoice Calculator. The application reads the item name, unit price, quantity, discount, and tax, then displays the subtotal, discount, tax, and total.
+
+On Day 23, I practiced Java conditions and loops by building a Number Guessing Game using Scanner. The program generates a random number between 1 and 100 and allows the user to enter guesses until the correct number is found. It uses a while loop and conditional statements to display whether each guess is too low or too high.
+
+
+On Day 24, I practiced Java Methods and Arrays by building a Student Grade Statistics application. The program allows users to enter the number of students and their grades, then calculates the total, average, highest, and lowest grades using reusable methods and arrays. It also validates grades to ensure they are between 0 and 100.
+
+
+On Day 25, I practiced Java Strings and debugging by building a Text Analyzer application. The program analyzes user input by counting characters, words, letters, vowels, consonants, digits, spaces, and special characters. It also validates input and handles empty or whitespace-only entries.
+
+
 # 2. Technologies Used
+
+2. Technologies Used
 
 * HTML5
 * CSS3
+* JavaScript
+* Java
+* JDK 21
+* IntelliJ IDEA
 * Visual Studio Code
 * Google Chrome
-* Git 
+* Git
 * GitHub
-* JavaScript
+* GitHub Desktop
 
 
 
 # 3. Project Structure
 
+3. Project Structure
+
 week-1-html-portfolio/
 │
-├── Week 1 - HTML/
-│   ├── index.html
-│   ├── personal-page.html
-│   ├── trainee-directory.html
-│   ├── registration-form.html
-│   ├── README.md
-│   ├── images/
-│   │   ├── day-01-page.png
-│   │   ├── day-02-personal-page.png
-│   │   ├── day-03-trainee-directory.png
-│   │   ├── day-04-registration-form.png
-│   │   ├── day-05-portfolio.png
-│   │   └── developer-avatar.png
-│   └── notes/
-│       ├── day-01-notes.md
-│       ├── day-02-notes.md
-│       ├── day-03-notes.md
-│       ├── day-04-notes.md
-│       └── day-05-notes.md
+├── index.html
+├── personal-page.html
+├── trainee-directory.html
+├── registration-form.html
+├── README.md
+│
+├── images/
+│   ├── day-01-page.png
+│   ├── day-02-personal-page.png
+│   ├── day-03-trainee-directory.png
+│   ├── day-04-registration-form.png
+│   ├── day-05-portfolio.png
+│   └── developer-avatar.png
+│
+├── notes/
+│   ├── day-01-notes.md
+│   ├── day-02-notes.md
+│   ├── day-03-notes.md
+│   ├── day-04-notes.md
+│   └── day-05-notes.md
 │
 ├── Week 2 - CSS/
 │   ├── reusable-cards.html
 │   ├── flexbox.html
 │   ├── grid-gallery.html
 │   ├── style.css
+│   │
 │   ├── images/
 │   │   ├── day-06-personal-page.png
 │   │   ├── day-06-registration-form.png
@@ -100,6 +125,7 @@ week-1-html-portfolio/
 │   │   ├── image4.jpg
 │   │   ├── image5.jpg
 │   │   └── image6.jpg
+│   │
 │   └── notes/
 │       ├── day-06-notes.md
 │       ├── day-07-notes.md
@@ -113,6 +139,7 @@ week-1-html-portfolio/
 │   ├── grade-statistics.html
 │   ├── student-functions.html
 │   ├── grade-calculator.html
+│   │
 │   ├── images/
 │   │   ├── day-11-calculator.png
 │   │   ├── day-11-addition.png
@@ -132,6 +159,7 @@ week-1-html-portfolio/
 │   │   ├── day-15-non-numeric-grades.png
 │   │   ├── day-15-grade-above-maximum.png
 │   │   └── day-15-final-result.png
+│   │
 │   └── notes/
 │       ├── day-11-notes.md
 │       ├── day-12-notes.md
@@ -144,6 +172,7 @@ week-1-html-portfolio/
 │   ├── day-17-todo-validation.html
 │   ├── day-18-todo-local-storage.html
 │   ├── day-19-modern-javascript.html
+│   │
 │   ├── images/
 │   │   ├── day-16-todo-app-empty.png
 │   │   ├── day-16-todo-app-task-added.png
@@ -161,23 +190,51 @@ week-1-html-portfolio/
 │   │   ├── day-19-test-4-undo-active-filter.png
 │   │   ├── day-19-test-5-delete-task.png
 │   │   └── day-19-test-6-fetch-suggestions.png
+│   │
 │   └── notes/
 │       ├── day-16-notes.md
 │       ├── day-17-notes.md
 │       ├── day-18-notes.md
 │       └── day-19-notes.md
 │
-└── README.md
+└── week5-java/
+    ├── .gitignore
+    │
+    ├── src/
+    │   ├── HelloWorld.java
+    │   ├── InvoiceCalculator.java
+    │   ├── NumberGuessingGame.java
+    │   ├── StudentGradeStatistics.java
+    │   └── TextAnalyzer.java
+    │
+    ├── images/
+    │   ├── day-21-hello-world.png
+    │   ├── day-22-invoice-calculator1.png
+    │   ├── day-22-invoice-calculator2.png
+    │   ├── day-23-test-1.png
+    │   ├── day-23-test-2.png
+    │   ├── day-23-test-3.png
+    │   ├── day-24-test-1.png
+    │   ├── day-24-test-2.png
+    │   ├── day-25-test-1.png
+    │   ├── day-25-test-2.png
+    │   └── day-25-test-3.png
+    │
+    └── notes/
+        ├── day-21-notes.md
+        ├── day-22-notes.md
+        ├── day-23-notes.md
+        ├── day-24-notes.md
+        └── day-25-notes.md
 
-    
-# 4. Setup & Run Instructions
 
+## 4. Setup & Run Instructions
 
 Opening the Project
 
-1. Open the main project folder in Visual Studio Code.
+1. Open the main project folder in Visual Studio Code or IntelliJ IDEA, depending on the project.
 2. Navigate to the weekly folder containing the project you want to run.
-3. Open the selected HTML file in Google Chrome.
+3. Open the selected HTML file in Google Chrome, or run the Java program using IntelliJ IDEA.
 
 Running the HTML Portfolio
 
@@ -259,22 +316,77 @@ Running the To-Do List Validation Application
 7. Use the Delete button to remove a task.
 8. Check the validation and success messages.
 
+Running the Other Week 4 JavaScript Projects
+
 1. Clone or download this repository.
-2. Open the `Week 4 - JavaScript To-Do` folder.
+2. Open the Week 4 - JavaScript To-Do folder.
 3. Open the HTML file for the day you want to run:
-   - `index.html` – Day 16: DOM Updates
-   - `day-17-todo-validation.html` – Day 17: Forms and Validation
-   - `day-18-todo-local-storage.html` – Day 18: Local Storage and JSON
-4. Open the selected HTML file in your web browser
+    * index.html – Day 16: DOM Updates
+    * day-17-todo-validation.html – Day 17: Forms and Validation
+    * day-18-todo-local-storage.html – Day 18: Local Storage and JSON
+4. Open the selected HTML file in your web browser.
 
-## day -19
+Day 19 – Modern JavaScript
 
-1. Open the `Week 4 - JavaScript To-Do` folder.
-2. Open `day-19-modern-javascript.html`.
+1. Open the Week 4 - JavaScript To-Do folder.
+2. Open day-19-modern-javascript.html.
 3. Open the file in your web browser.
 4. Make sure you have an internet connection to load suggested tasks from the JSONPlaceholder API.
 
-No additional dependencies or installations are required.
+Running the Java Hello World Program
+
+1. Make sure JDK 21 is installed on your computer.
+2. Open the main project folder in IntelliJ IDEA.
+3. Navigate to the Week 5 - Java Fundamentals folder.
+4. Open HelloWorld.java.
+5. Click the green Run icon next to the main method.
+6. Check the Run console for the following output:
+
+Hello, World!
+I am learning Java!
+
+Dependencies
+
+* HTML, CSS, and JavaScript projects can be opened directly in Google Chrome.
+* Java projects require JDK 21 and IntelliJ IDEA.
+* No additional dependencies or installations are required for the projects completed so far.
+
+Running the Java Invoice Calculator (Day 22)
+
+1. Make sure JDK 21 is installed.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/InvoiceCalculator.java.
+4. Click the green Run icon next to the main method.
+5. Enter the item name, unit price, quantity, discount, and tax in the Run console.
+
+Running the Java Number Guessing Game (Day 23)
+
+1. Make sure JDK 21 is installed.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/NumberGuessingGame.java.
+4. Click the green Run icon next to the main method.
+5. Enter a number between 1 and 100 in the Run console.
+6. Follow the messages to check whether the guess is too low or too high.
+7. Continue guessing until the correct number is entered.
+
+Running the Java Student Grade Statistics Program (Day 24)
+
+1. Make sure JDK 21 is installed on your computer.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/StudentGradeStatistics.java.
+4. Click the green Run icon next to the main method.
+5. Enter the number of students in the Run console.
+6. Enter each student’s grade when prompted.
+7. Check the displayed total, average, highest, and lowest grades.
+
+Running the Java Text Analyzer (Day 25)
+
+1. Make sure JDK 21 is installed.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/TextAnalyzer.java.
+4. Click the green Run icon next to the main method.
+5. Enter text in the Run console.
+6. Check the displayed text analysis results.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -437,7 +549,7 @@ No additional dependencies or installations are required.
 ![Day 17 - Delete Task](<Week 4 - JavaScript To-Do/images/day-17-test-5-delete-task.png>)
 
 ### Day 18 – Local Storage and JSON
-![Task Persistence](images/taskkeeper-task-persistence.png)
+![Day 18 - Local Storage and JSON](Week%204%20-%20JavaScript%20To-Do/images/day-18-test-1-task-persistence.png)
 
 ### Day 19 – Modern JavaScript
 
@@ -452,6 +564,46 @@ No additional dependencies or installations are required.
 ![Delete Task](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-5-delete-task.png)
 
 ![Fetch Suggestions](Week%204%20-%20JavaScript%20To-Do/images/day-19-test-6-fetch-suggestions.png)
+
+### Day 21 – Java Setup and Syntax
+
+![Day 21 – Java Hello World](<Week 5 - Java Fundamentals/images/day-21-hello-world.png>)
+
+
+### Day 22 – Types and Operators
+
+![Day 22 - invoice-calculator.png](week5-java/images/day-22-invoice-calculator.png)
+
+![Day 22 - Test 2](week5-java/images/day-22-invoice-calculator2.png)
+
+
+### Day 23 – Conditions and Loops
+
+![Day 23 - Test 1](week5-java/images/day-23-test-1.png)
+
+![Day 23 - Test 2](week5-java/images/day-23-test-2.png)
+
+![Day 23 - Test 3](week5-java/images/day-23-test-3.png)
+
+
+### Day 24 – Methods and Arrays
+
+**Test 1 – Student Grade Statistics**
+
+![Day 24 - Test 1](week5-java/images/day-24-test-1.png)
+
+**Test 2 – Student Grade Statistics**
+
+![Day 24 - Test 2](week5-java/images/day-24-test-2.png)
+
+### Day 25 – Strings and Debugging
+
+![Day 25 - Test 1](week5-java/images/day-25-test-1.png)
+
+![Day 25 - Test 2](week5-java/images/day-25-test-2.png)
+
+![Day 25 - Test 3](week5-java/images/day-25-test-3.png)
+
 
 
 # 6. Known Limitations
@@ -799,3 +951,115 @@ The To-Do List Validation application worked successfully. All five tested cases
 - Added task editing and improved task filters.
 - Used JSON and Local Storage to persist tasks.
 - Completed six test cases successfully.
+
+
+### Day 21 – Java Setup and Syntax
+
+- Installed and configured JDK 21.
+- Installed and configured IntelliJ IDEA.
+- Created and ran my first Java program (`HelloWorld.java`).
+- Learned the basic Java class structure and the `main` method.
+- Used `System.out.println()` to display messages in the console.
+- Verified the program output successfully.
+
+### Day 22 – Types and Operators
+
+* Used String, int, and double data types.
+* Used arithmetic operators to calculate subtotal, discount, tax, and total.
+* Read user input using Scanner.
+* Formatted output to two decimal places using printf().
+* Built a Simple Invoice Calculator.
+
+# Testing:
+
+* Test Case 1: Notebook, 2.5 × 4, discount 10%, tax 16%. Total: 10.44 JOD. Status: Passed
+* Test Case 2: Mouse, 12.75 × 2, discount 0%, tax 16%. Total: 29.58 JOD. Status: Passed
+
+
+### Day 23 – Conditions and Loops
+
+- Practiced using conditional statements in Java.
+- Used if, else if, and else to compare the user's guess with a secret number.
+- Used Random to generate a random number between 1 and 100.
+- Used Scanner to read the user's guesses from the console.
+- Practiced using a while loop to repeat the guessing process until the correct number is entered.
+- Built a Number Guessing Game.
+
+**Testing:**
+
+Test Case 1:
+- Input: 50
+- Actual Result: Too low! Try again.
+- Status: Passed
+
+Test Case 2:
+- Input: 100
+- Actual Result: Too high! Try again.
+- Status: Passed
+
+Test Case 3:
+- Input: 84
+- Actual Result: Congratulations! You guessed the correct number!
+- Status: Passed
+
+**Result:**
+
+The Number Guessing Game worked successfully. All tested cases produced the expected results, and the program finished successfully with exit code 0.
+
+
+### Day 24 – Methods and Arrays
+
+* Practiced creating and using methods in Java.
+* Learned how to declare and work with arrays.
+* Used for loops to process student grades.
+* Created reusable methods to calculate grade statistics.
+* Calculated the total and average of student grades.
+* Found the highest and lowest grades using methods.
+* Used Scanner to read user input.
+* Added input validation to ensure grades are between 0 and 100.
+* Built a Student Grade Statistics application.
+
+Testing:
+
+Test Case 1:
+
+* Number of students: 5
+* Grades: 90, 80, 70, 100, 60
+* Total Grades: 400
+* Average Grade: 80.00
+* Highest Grade: 100
+* Lowest Grade: 60
+* Status: Passed
+
+Test Case 2:
+
+* Number of students: 4
+* Grades: 50, 75, 85, 90
+* Total Grades: 300
+* Average Grade: 75.00
+* Highest Grade: 90
+* Lowest Grade: 50
+* Status: Passed
+
+Result:
+
+The Student Grade Statistics application worked successfully. Both test cases produced the expected results, and the program finished successfully with exit code 0.
+
+### Day 25 – Strings and Debugging
+
+* Practiced working with Java Strings and String methods.
+* Used loops and conditional statements to analyze text.
+* Counted characters, words, letters, vowels, consonants, digits, spaces, and special characters.
+* Added input validation to reject empty and whitespace-only input.
+* Built a Text Analyzer application.
+
+Testing:
+
+* Test Case 1: Normal text input – Passed.
+* Test Case 2: Empty input – Passed.
+* Test Case 3: Mixed text input – Passed.
+* Additional Test: Whitespace-only input – Passed.
+
+Result:
+
+The Text Analyzer application worked successfully. All tested cases passed.
