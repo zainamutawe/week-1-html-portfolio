@@ -41,6 +41,8 @@ On Day 21, I set up the Java development environment and created my first Java p
 
 On Day 22, I practiced Java data types and arithmetic operators by building a Simple Invoice Calculator. The application reads the item name, unit price, quantity, discount, and tax, then displays the subtotal, discount, tax, and total.
 
+On Day 23, I practiced Java conditions and loops by building a Number Guessing Game using Scanner. The program generates a random number between 1 and 100 and allows the user to enter guesses until the correct number is found. It uses a while loop and conditional statements to display whether each guess is too low or too high.
+
 
 # 2. Technologies Used
 
@@ -62,7 +64,6 @@ On Day 22, I practiced Java data types and arithmetic operators by building a Si
 
 # 3. Project Structure
 
-```
 week-1-html-portfolio/
 │
 ├── index.html
@@ -184,15 +185,19 @@ week-1-html-portfolio/
     ├── .gitignore
     ├── src/
     │   ├── HelloWorld.java
-    │   └── InvoiceCalculator.java
+    │   ├── InvoiceCalculator.java
+    │   └── NumberGuessingGame.java
     ├── images/
     │   ├── day-21-hello-world.png
     │   ├── day-22-invoice-calculator1.png
-    │   └── day-22-invoice-calculator2.png
+    │   ├── day-22-invoice-calculator2.png
+    │   ├── day-23-test-1.png
+    │   ├── day-23-test-2.png
+    │   └── day-23-test-3.png
     └── notes/
         ├── day-21-notes.md
-        └── day-22-notes.md
-```
+        ├── day-22-notes.md
+        └── day-23-notes.md
 
 
 
@@ -326,6 +331,16 @@ Running the Java Invoice Calculator (Day 22)
 3. Open src/InvoiceCalculator.java.
 4. Click the green Run icon next to the main method.
 5. Enter the item name, unit price, quantity, discount, and tax in the Run console.
+
+Running the Java Number Guessing Game (Day 23)
+
+1. Make sure JDK 21 is installed.
+2. Open the week5-java folder in IntelliJ IDEA.
+3. Open src/NumberGuessingGame.java.
+4. Click the green Run icon next to the main method.
+5. Enter a number between 1 and 100 in the Run console.
+6. Follow the messages to check whether the guess is too low or too high.
+7. Continue guessing until the correct number is entered.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -514,6 +529,15 @@ Running the Java Invoice Calculator (Day 22)
 ![Day 22 - invoice-calculator.png](week5-java/images/day-22-invoice-calculator.png)
 
 ![Day 22 - Test 2](week5-java/images/day-22-invoice-calculator2.png)
+
+
+### Day 23 – Conditions and Loops
+
+![Day 23 - Test 1](week5-java/images/day-23-test-1.png)
+
+![Day 23 - Test 2](week5-java/images/day-23-test-2.png)
+
+![Day 23 - Test 3](week5-java/images/day-23-test-3.png)
 
 
 
@@ -885,3 +909,34 @@ The To-Do List Validation application worked successfully. All five tested cases
 
 * Test Case 1: Notebook, 2.5 × 4, discount 10%, tax 16%. Total: 10.44 JOD. Status: Passed
 * Test Case 2: Mouse, 12.75 × 2, discount 0%, tax 16%. Total: 29.58 JOD. Status: Passed
+
+
+### Day 23 – Conditions and Loops
+
+- Practiced using conditional statements in Java.
+- Used if, else if, and else to compare the user's guess with a secret number.
+- Used Random to generate a random number between 1 and 100.
+- Used Scanner to read the user's guesses from the console.
+- Practiced using a while loop to repeat the guessing process until the correct number is entered.
+- Built a Number Guessing Game.
+
+**Testing:**
+
+Test Case 1:
+- Input: 50
+- Actual Result: Too low! Try again.
+- Status: Passed
+
+Test Case 2:
+- Input: 100
+- Actual Result: Too high! Try again.
+- Status: Passed
+
+Test Case 3:
+- Input: 84
+- Actual Result: Congratulations! You guessed the correct number!
+- Status: Passed
+
+**Result:**
+
+The Number Guessing Game worked successfully. All tested cases produced the expected results, and the program finished successfully with exit code 0.
