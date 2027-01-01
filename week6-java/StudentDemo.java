@@ -2,26 +2,31 @@ public class StudentDemo {
 
     public static void main(String[] args) {
 
-        // Create the first student object
-        Student student1 = new Student();
+        // Create student objects using the constructor
+        Student student1 = new Student(
+                "Lina", 20, "S1003", "Information Technology"
+        );
 
-        student1.name = "Lina";
-        student1.age = 20;
-        student1.studentId = "S1003";
-        student1.major = "Information Technology";
+        Student student2 = new Student(
+                "Sara", 22, "S1002", "Software Engineering"
+        );
 
-        // Create the second student object
-        Student student2 = new Student();
-
-        student2.name = "Sara";
-        student2.age = 22;
-        student2.studentId = "S1002";
-        student2.major = "Software Engineering";
-
-        // Display student information
+        // Display original student information
         System.out.println("=== Student Management System ===");
 
         student1.displayInfo();
         student2.displayInfo();
+
+        // Update student information using setters
+        student1.setAge(21);
+        student1.setMajor("Computer Science");
+
+        // Read student information using getters
+        System.out.println("\n=== Updated Student Information ===");
+
+        System.out.println("Student Name: " + student1.getName());
+        System.out.println("Updated Age: " + student1.getAge());
+        System.out.println("Student ID: " + student1.getStudentId());
+        System.out.println("Updated Major: " + student1.getMajor());
     }
 }

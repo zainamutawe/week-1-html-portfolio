@@ -53,6 +53,9 @@ On Day 25, I practiced Java Strings and debugging by building a Text Analyzer ap
 On Day 26, I practiced Java Classes and Objects by creating a Student class and a StudentDemo application. I created multiple Student objects and assigned each object student information, including name, age, student ID, and major. I also practiced accessing object fields and displaying student information in the console.
 
 
+On Day 27, I practiced Java Encapsulation by updating the Student class to use private fields, a constructor, and getter and setter methods. I used getters to access student information and setters to update student data. I also added age validation to prevent invalid age values.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -231,10 +234,12 @@ week-1-html-portfolio/
 └── week6-java/
     ├── images/
     │   ├── day-26-test-1.png
-    │   └── day-26-test-2.png
+    │   ├── day-26-test-2.png
+    │   └── day-27-test-1.png
     │
     ├── notes/
-    │   └── day-26-notes.md
+    │   ├── day-26-notes.md
+    │   └── day-27-notes.md
     │
     ├── Student.java
     └── StudentDemo.java
@@ -408,6 +413,17 @@ Running the Java Student Demo (Day 26)
 5. Open StudentDemo.java.
 6. Click the green Run icon next to the main method in StudentDemo.java.
 7. Check the Run console for the student information.
+
+
+Running the Java Encapsulation Demo (Day 27)
+
+1. Make sure JDK 21 is installed.
+2. Open the main project folder in IntelliJ IDEA.
+3. Open the week6-java folder.
+4. Open Student.java.
+5. Open StudentDemo.java.
+6. Click the green Run icon next to the main method in StudentDemo.java.
+7. Check the Run console for the student information and updated values.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -636,6 +652,8 @@ Running the Java Student Demo (Day 26)
 
 ![Day 26 - Test 2](week6-java/images/day-26-test-2.png)
 
+
+![Day 27 - Test 1](week6-java/images/day-27-test-1.png)
 
 
 # 6. Known Limitations
@@ -1115,3 +1133,22 @@ The Text Analyzer application worked successfully. All tested cases passed.
 **Result:**
 
 The Student Demo application worked successfully. Both student objects were created and their information was displayed correctly in the console.
+
+
+### Day 27 – Encapsulation
+
+* Practiced encapsulation in Java.
+* Declared Student class fields as private.
+* Created a constructor to initialize student objects.
+* Created getter methods to access private fields.
+* Created setter methods to update student information.
+* Added age validation to prevent invalid values.
+* Used getters and setters to access and update student data.
+
+Testing:
+
+* Test Case 1: Created student objects using the constructor and displayed their information – Passed.
+
+Result:
+
+The Student Demo application ran successfully. Student information was accessed and updated using getter and setter methods.
