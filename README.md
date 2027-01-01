@@ -56,6 +56,9 @@ On Day 26, I practiced Java Classes and Objects by creating a Student class and 
 On Day 27, I practiced Java Encapsulation by updating the Student class to use private fields, a constructor, and getter and setter methods. I used getters to access student information and setters to update student data. I also added age validation to prevent invalid age values.
 
 
+On Day 28, I practiced Java Inheritance and Polymorphism by creating a Person superclass and StudentInheritance and Teacher subclasses. I used inheritance to share common properties and methods, and method overriding to display specific information for students and teachers. I also practiced polymorphism by storing different objects in a Person array and calling their overridden displayInfo() methods.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -235,14 +238,21 @@ week-1-html-portfolio/
     ├── images/
     │   ├── day-26-test-1.png
     │   ├── day-26-test-2.png
-    │   └── day-27-test-1.png
+    │   ├── day-27-test-1.png
+    │   ├── day-28-test-1.png
+    │   └── day-28-test-2.png
     │
     ├── notes/
     │   ├── day-26-notes.md
-    │   └── day-27-notes.md
+    │   ├── day-27-notes.md
+    │   └── day-28-notes.md
     │
     ├── Student.java
-    └── StudentDemo.java
+    ├── StudentDemo.java
+    ├── Person.java
+    ├── StudentInheritance.java
+    ├── Teacher.java
+    └── InheritanceDemo.java
 
 ## 4. Setup & Run Instructions
 
@@ -424,6 +434,18 @@ Running the Java Encapsulation Demo (Day 27)
 5. Open StudentDemo.java.
 6. Click the green Run icon next to the main method in StudentDemo.java.
 7. Check the Run console for the student information and updated values.
+
+Running the Java Inheritance and Polymorphism Demo (Day 28)
+
+1. Make sure JDK 21 is installed.
+2. Open the main project folder in IntelliJ IDEA.
+3. Open the week6-java folder.
+4. Open Person.java.
+5. Open StudentInheritance.java.
+6. Open Teacher.java.
+7. Open InheritanceDemo.java.
+8. Click the green Run icon next to the main method in InheritanceDemo.java.
+9. Check the Run console for student and teacher information and the polymorphism test results.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -654,6 +676,17 @@ Running the Java Encapsulation Demo (Day 27)
 
 
 ![Day 27 - Test 1](week6-java/images/day-27-test-1.png)
+
+
+### Day 28 – Inheritance and Polymorphism
+
+**Test 1 – Student and Teacher Objects**
+
+![Day 28 - Test 1](week6-java/images/day-28-test-1.png)
+
+**Test 2 – Different Student and Teacher Data**
+
+![Day 28 - Test 2](week6-java/images/day-28-test-2.png)
 
 
 # 6. Known Limitations
@@ -1152,3 +1185,23 @@ Testing:
 Result:
 
 The Student Demo application ran successfully. Student information was accessed and updated using getter and setter methods.
+
+
+### Day 28 – Inheritance and Polymorphism
+
+- Learned how inheritance allows one class to reuse properties and methods from another class.
+- Created a Person superclass with shared student and teacher information.
+- Created StudentInheritance and Teacher subclasses extending the Person class.
+- Practiced method overriding by implementing displayInfo() in the subclasses.
+- Created Student and Teacher objects using the parent class reference.
+- Practiced polymorphism by storing different objects in a Person array.
+- Used a for-each loop to call the overridden displayInfo() method for each object.
+
+**Testing:**
+
+- Test Case 1: Created and displayed Lina and Ahmad using inheritance and polymorphism – Passed.
+- Test Case 2: Created and displayed Sara and Omar with different information – Passed.
+
+**Result:**
+
+The InheritanceDemo application ran successfully. Both student and teacher objects displayed their specific information correctly, and polymorphism worked as expected.
