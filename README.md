@@ -50,6 +50,9 @@ On Day 24, I practiced Java Methods and Arrays by building a Student Grade Stati
 On Day 25, I practiced Java Strings and debugging by building a Text Analyzer application. The program analyzes user input by counting characters, words, letters, vowels, consonants, digits, spaces, and special characters. It also validates input and handles empty or whitespace-only entries.
 
 
+On Day 26, I practiced Java Classes and Objects by creating a Student class and a StudentDemo application. I created multiple Student objects and assigned each object student information, including name, age, student ID, and major. I also practiced accessing object fields and displaying student information in the console.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -69,8 +72,6 @@ On Day 25, I practiced Java Strings and debugging by building a Text Analyzer ap
 
 
 # 3. Project Structure
-
-3. Project Structure
 
 week-1-html-portfolio/
 │
@@ -197,36 +198,46 @@ week-1-html-portfolio/
 │       ├── day-18-notes.md
 │       └── day-19-notes.md
 │
-└── week5-java/
-    ├── .gitignore
-    │
-    ├── src/
-    │   ├── HelloWorld.java
-    │   ├── InvoiceCalculator.java
-    │   ├── NumberGuessingGame.java
-    │   ├── StudentGradeStatistics.java
-    │   └── TextAnalyzer.java
-    │
+├── week5-java/
+│   ├── .gitignore
+│   │
+│   ├── src/
+│   │   ├── HelloWorld.java
+│   │   ├── InvoiceCalculator.java
+│   │   ├── NumberGuessingGame.java
+│   │   ├── StudentGradeStatistics.java
+│   │   └── TextAnalyzer.java
+│   │
+│   ├── images/
+│   │   ├── day-21-hello-world.png
+│   │   ├── day-22-invoice-calculator1.png
+│   │   ├── day-22-invoice-calculator2.png
+│   │   ├── day-23-test-1.png
+│   │   ├── day-23-test-2.png
+│   │   ├── day-23-test-3.png
+│   │   ├── day-24-test-1.png
+│   │   ├── day-24-test-2.png
+│   │   ├── day-25-test-1.png
+│   │   ├── day-25-test-2.png
+│   │   └── day-25-test-3.png
+│   │
+│   └── notes/
+│       ├── day-21-notes.md
+│       ├── day-22-notes.md
+│       ├── day-23-notes.md
+│       ├── day-24-notes.md
+│       └── day-25-notes.md
+│
+└── week6-java/
     ├── images/
-    │   ├── day-21-hello-world.png
-    │   ├── day-22-invoice-calculator1.png
-    │   ├── day-22-invoice-calculator2.png
-    │   ├── day-23-test-1.png
-    │   ├── day-23-test-2.png
-    │   ├── day-23-test-3.png
-    │   ├── day-24-test-1.png
-    │   ├── day-24-test-2.png
-    │   ├── day-25-test-1.png
-    │   ├── day-25-test-2.png
-    │   └── day-25-test-3.png
+    │   ├── day-26-test-1.png
+    │   └── day-26-test-2.png
     │
-    └── notes/
-        ├── day-21-notes.md
-        ├── day-22-notes.md
-        ├── day-23-notes.md
-        ├── day-24-notes.md
-        └── day-25-notes.md
-
+    ├── notes/
+    │   └── day-26-notes.md
+    │
+    ├── Student.java
+    └── StudentDemo.java
 
 ## 4. Setup & Run Instructions
 
@@ -387,6 +398,16 @@ Running the Java Text Analyzer (Day 25)
 4. Click the green Run icon next to the main method.
 5. Enter text in the Run console.
 6. Check the displayed text analysis results.
+
+Running the Java Student Demo (Day 26)
+
+1. Make sure JDK 21 is installed.
+2. Open the main project folder in IntelliJ IDEA.
+3. Open the week6-java folder.
+4. Open Student.java.
+5. Open StudentDemo.java.
+6. Click the green Run icon next to the main method in StudentDemo.java.
+7. Check the Run console for the student information.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -603,6 +624,17 @@ Running the Java Text Analyzer (Day 25)
 ![Day 25 - Test 2](week5-java/images/day-25-test-2.png)
 
 ![Day 25 - Test 3](week5-java/images/day-25-test-3.png)
+
+
+### Day 26 – Classes and Objects
+
+**Test 1 – Student Demo**
+
+![Day 26 - Test 1](week6-java/images/day-26-test-1.png)
+
+**Test 2 – Student Demo**
+
+![Day 26 - Test 2](week6-java/images/day-26-test-2.png)
 
 
 
@@ -1063,3 +1095,23 @@ Testing:
 Result:
 
 The Text Analyzer application worked successfully. All tested cases passed.
+
+
+### Day 26 – Classes and Objects
+
+- Learned how to create Java classes and objects.
+- Created a Student class with student information fields.
+- Created multiple Student objects using the Student class.
+- Assigned values to object fields.
+- Practiced accessing object properties.
+- Displayed student information using System.out.println().
+- Built a Student Demo application.
+
+**Testing:**
+
+- Test Case 1: Created and displayed the first student object – Passed.
+- Test Case 2: Created and displayed the second student object – Passed.
+
+**Result:**
+
+The Student Demo application worked successfully. Both student objects were created and their information was displayed correctly in the console.
