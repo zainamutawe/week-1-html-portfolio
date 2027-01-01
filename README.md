@@ -59,6 +59,9 @@ On Day 27, I practiced Java Encapsulation by updating the Student class to use p
 On Day 28, I practiced Java Inheritance and Polymorphism by creating a Person superclass and StudentInheritance and Teacher subclasses. I used inheritance to share common properties and methods, and method overriding to display specific information for students and teachers. I also practiced polymorphism by storing different objects in a Person array and calling their overridden displayInfo() methods.
 
 
+On Day 29, I practiced Java Collections and Exception Handling by building a CollectionsDemo application. I used ArrayList to store student names, HashMap to store student grades, and try-catch blocks to handle invalid input. I also added input validation to ensure student names are not empty and grades are between 0 and 100.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -240,19 +243,23 @@ week-1-html-portfolio/
     │   ├── day-26-test-2.png
     │   ├── day-27-test-1.png
     │   ├── day-28-test-1.png
-    │   └── day-28-test-2.png
+    │   ├── day-28-test-2.png
+    │   ├── day-29-test-1.png
+    │   └── day-29-test-2.png
     │
     ├── notes/
     │   ├── day-26-notes.md
     │   ├── day-27-notes.md
-    │   └── day-28-notes.md
+    │   ├── day-28-notes.md
+    │   └── day-29-notes.md
     │
     ├── Student.java
     ├── StudentDemo.java
     ├── Person.java
     ├── StudentInheritance.java
     ├── Teacher.java
-    └── InheritanceDemo.java
+    ├── InheritanceDemo.java
+    └── CollectionsDemo.java
 
 ## 4. Setup & Run Instructions
 
@@ -446,6 +453,17 @@ Running the Java Inheritance and Polymorphism Demo (Day 28)
 7. Open InheritanceDemo.java.
 8. Click the green Run icon next to the main method in InheritanceDemo.java.
 9. Check the Run console for student and teacher information and the polymorphism test results.
+
+Running the Java Collections and Exceptions Demo (Day 29)
+
+1. Make sure JDK 21 is installed.
+2. Open the main project folder in IntelliJ IDEA.
+3. Open the week6-java folder.
+4. Open CollectionsDemo.java.
+5. Click the green Run icon next to the main method.
+6. Enter a student name when prompted.
+7. Enter a numeric grade between 0 and 100.
+8. Check the Run console to verify that the student and grade were added successfully.
 
 # 5. Screenshots
 ## Day 1 - HTML Page
@@ -688,6 +706,16 @@ Running the Java Inheritance and Polymorphism Demo (Day 28)
 
 ![Day 28 - Test 2](week6-java/images/day-28-test-2.png)
 
+
+### Day 29 – Collections and Exceptions
+
+**Test 1 – Add a Student Successfully**
+
+![Day 29 - Test 1](week6-java/images/day-29-test-1.png)
+
+**Test 2 – Add Another Student Successfully**
+
+![Day 29 - Test 2](week6-java/images/day-29-test-2.png)
 
 # 6. Known Limitations
 NO Known limitation at this stage.
@@ -1205,3 +1233,24 @@ The Student Demo application ran successfully. Student information was accessed 
 **Result:**
 
 The InheritanceDemo application ran successfully. Both student and teacher objects displayed their specific information correctly, and polymorphism worked as expected.
+
+
+### Day 29 – Collections and Exceptions
+
+- Practiced using ArrayList to store student names.
+- Used HashMap to store student names and grades.
+- Used loops to display student information and grades.
+- Practiced exception handling using try-catch blocks.
+- Used NumberFormatException to handle non-numeric grade input.
+- Used IllegalArgumentException to validate student names and grades.
+- Added new students and their grades through user input.
+- Validated grades to ensure they are between 0 and 100.
+
+**Testing:**
+
+- Test Case 1: Added Zaina with a valid grade of 92 – Passed.
+- Test Case 2: Added Mona with a valid grade of 92 – Passed.
+
+**Result:**
+
+The CollectionsDemo application ran successfully. Both test cases accepted valid student information and displayed the updated student grades.
