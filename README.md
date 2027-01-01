@@ -62,6 +62,9 @@ On Day 28, I practiced Java Inheritance and Polymorphism by creating a Person su
 On Day 29, I practiced Java Collections and Exception Handling by building a CollectionsDemo application. I used ArrayList to store student names, HashMap to store student grades, and try-catch blocks to handle invalid input. I also added input validation to ensure student names are not empty and grades are between 0 and 100.
 
 
+On Day 30, I completed a Java Student Management System console application. The program allows users to add, view, search, update, and delete student records using a menu-driven interface. I practiced combining Object-Oriented Programming, ArrayList, classes, objects, methods, loops, and user input using Scanner to build a practical CRUD application.
+
+
 # 2. Technologies Used
 
 2. Technologies Used
@@ -193,7 +196,7 @@ week-1-html-portfolio/
 │   │   ├── day-17-test-3-valid-task.png
 │   │   ├── day-17-test-4-invalid-edit.png
 │   │   ├── day-17-test-5-delete-task.png
-│   │   ├── taskkeeper-task-persistence.png
+│   │   ├── day-18-test-1-task-persistence.png
 │   │   ├── day-19-test-1-add-task.png
 │   │   ├── day-19-test-2-complete-active-filter.png
 │   │   ├── day-19-test-3-edit-task.png
@@ -245,13 +248,21 @@ week-1-html-portfolio/
     │   ├── day-28-test-1.png
     │   ├── day-28-test-2.png
     │   ├── day-29-test-1.png
-    │   └── day-29-test-2.png
+    │   ├── day-29-test-2.png
+    │   ├── day-30-test-1.png
+    │   ├── day-30-test-2.png
+    │   ├── day-30-test-3.png
+    │   ├── day-30-test-4.png
+    │   ├── day-30-test-5.png
+    │   ├── day-30-test-6.png
+    │   └── day-30-test-7.png
     │
     ├── notes/
     │   ├── day-26-notes.md
     │   ├── day-27-notes.md
     │   ├── day-28-notes.md
-    │   └── day-29-notes.md
+    │   ├── day-29-notes.md
+    │   └── day-30-notes.md
     │
     ├── Student.java
     ├── StudentDemo.java
@@ -259,213 +270,11 @@ week-1-html-portfolio/
     ├── StudentInheritance.java
     ├── Teacher.java
     ├── InheritanceDemo.java
-    └── CollectionsDemo.java
-
-## 4. Setup & Run Instructions
-
-Opening the Project
-
-1. Open the main project folder in Visual Studio Code or IntelliJ IDEA, depending on the project.
-2. Navigate to the weekly folder containing the project you want to run.
-3. Open the selected HTML file in Google Chrome, or run the Java program using IntelliJ IDEA.
-
-Running the HTML Portfolio
-
-1. Open the Week 1 - HTML folder.
-2. Open one of the following HTML pages:
-    * index.html
-    * personal-page.html
-    * trainee-directory.html
-    * registration-form.html
-3. Open the selected HTML file in Google Chrome.
-4. Use the navigation menu to move between the portfolio pages.
-
-Running the CSS Projects
-
-1. Open the Week 2 - CSS folder.
-2. Open one of the following HTML files:
-    * reusable-cards.html
-    * flexbox.html
-    * grid-gallery.html
-3. Open the selected HTML file in Google Chrome.
-4. Check that the CSS styling is displayed correctly.
-
-Running the JavaScript Calculator
-
-1. Open the Week 3 - JavaScript folder.
-2. Open calculator.html in Google Chrome.
-3. Enter two numbers.
-4. Select an arithmetic operation.
-5. Click the Calculate button to display the result.
-
-Running the Student Grade Classification Tool
-
-1. Open grade-classifier.html in Google Chrome.
-2. Enter a student’s grade.
-3. Click the Classify Grade button to display the classification.
-
-Running the Student Grades Statistics Application
-
-1. Open grade-statistics.html in Google Chrome.
-2. Enter a student’s grade.
-3. Click the Add Grade button.
-4. Repeat to add more grades.
-5. Click Calculate Statistics to display the total and average.
-
-Running the Student Grades Manager Application
-
-1. Open student-functions.html in Google Chrome.
-2. Enter a student’s name.
-3. Enter the student’s grades separated by commas.
-4. Click the Add Student button.
-5. Repeat to add more students.
-6. View each student’s grades, total, and average in the results section.
-
-Running the Interactive Grade Calculator
-
-1. Open grade-calculator.html in Google Chrome.
-2. Enter the student’s name.
-3. Enter multiple grades separated by commas.
-4. Click the Calculate Results button.
-5. View the student’s grades, total, average, and classification.
-
-Running the JavaScript To-Do List Application
-
-1. Open the Week 4 - JavaScript To-Do folder.
-2. Open index.html in Google Chrome.
-3. Enter a task in the input field.
-4. Click the Add Task button to add the task.
-5. Use the Edit button to update a task.
-6. Use the Delete button to remove a task.
-
-Running the To-Do List Validation Application
-
-1. Open the Week 4 - JavaScript To-Do folder.
-2. Open day-17-todo-validation.html in Google Chrome.
-3. Try submitting an empty task.
-4. Enter a task shorter than 3 characters to test validation.
-5. Enter a valid task to add it to the list.
-6. Use the Edit button to update a task.
-7. Use the Delete button to remove a task.
-8. Check the validation and success messages.
-
-Running the Other Week 4 JavaScript Projects
-
-1. Clone or download this repository.
-2. Open the Week 4 - JavaScript To-Do folder.
-3. Open the HTML file for the day you want to run:
-    * index.html – Day 16: DOM Updates
-    * day-17-todo-validation.html – Day 17: Forms and Validation
-    * day-18-todo-local-storage.html – Day 18: Local Storage and JSON
-4. Open the selected HTML file in your web browser.
-
-Day 19 – Modern JavaScript
-
-1. Open the Week 4 - JavaScript To-Do folder.
-2. Open day-19-modern-javascript.html.
-3. Open the file in your web browser.
-4. Make sure you have an internet connection to load suggested tasks from the JSONPlaceholder API.
-
-Running the Java Hello World Program
-
-1. Make sure JDK 21 is installed on your computer.
-2. Open the main project folder in IntelliJ IDEA.
-3. Navigate to the Week 5 - Java Fundamentals folder.
-4. Open HelloWorld.java.
-5. Click the green Run icon next to the main method.
-6. Check the Run console for the following output:
-
-Hello, World!
-I am learning Java!
-
-Dependencies
-
-* HTML, CSS, and JavaScript projects can be opened directly in Google Chrome.
-* Java projects require JDK 21 and IntelliJ IDEA.
-* No additional dependencies or installations are required for the projects completed so far.
-
-Running the Java Invoice Calculator (Day 22)
-
-1. Make sure JDK 21 is installed.
-2. Open the week5-java folder in IntelliJ IDEA.
-3. Open src/InvoiceCalculator.java.
-4. Click the green Run icon next to the main method.
-5. Enter the item name, unit price, quantity, discount, and tax in the Run console.
-
-Running the Java Number Guessing Game (Day 23)
-
-1. Make sure JDK 21 is installed.
-2. Open the week5-java folder in IntelliJ IDEA.
-3. Open src/NumberGuessingGame.java.
-4. Click the green Run icon next to the main method.
-5. Enter a number between 1 and 100 in the Run console.
-6. Follow the messages to check whether the guess is too low or too high.
-7. Continue guessing until the correct number is entered.
-
-Running the Java Student Grade Statistics Program (Day 24)
-
-1. Make sure JDK 21 is installed on your computer.
-2. Open the week5-java folder in IntelliJ IDEA.
-3. Open src/StudentGradeStatistics.java.
-4. Click the green Run icon next to the main method.
-5. Enter the number of students in the Run console.
-6. Enter each student’s grade when prompted.
-7. Check the displayed total, average, highest, and lowest grades.
-
-Running the Java Text Analyzer (Day 25)
-
-1. Make sure JDK 21 is installed.
-2. Open the week5-java folder in IntelliJ IDEA.
-3. Open src/TextAnalyzer.java.
-4. Click the green Run icon next to the main method.
-5. Enter text in the Run console.
-6. Check the displayed text analysis results.
-
-Running the Java Student Demo (Day 26)
-
-1. Make sure JDK 21 is installed.
-2. Open the main project folder in IntelliJ IDEA.
-3. Open the week6-java folder.
-4. Open Student.java.
-5. Open StudentDemo.java.
-6. Click the green Run icon next to the main method in StudentDemo.java.
-7. Check the Run console for the student information.
+    ├── CollectionsDemo.java
+    └── StudentManagementSystem.java
 
 
-Running the Java Encapsulation Demo (Day 27)
-
-1. Make sure JDK 21 is installed.
-2. Open the main project folder in IntelliJ IDEA.
-3. Open the week6-java folder.
-4. Open Student.java.
-5. Open StudentDemo.java.
-6. Click the green Run icon next to the main method in StudentDemo.java.
-7. Check the Run console for the student information and updated values.
-
-Running the Java Inheritance and Polymorphism Demo (Day 28)
-
-1. Make sure JDK 21 is installed.
-2. Open the main project folder in IntelliJ IDEA.
-3. Open the week6-java folder.
-4. Open Person.java.
-5. Open StudentInheritance.java.
-6. Open Teacher.java.
-7. Open InheritanceDemo.java.
-8. Click the green Run icon next to the main method in InheritanceDemo.java.
-9. Check the Run console for student and teacher information and the polymorphism test results.
-
-Running the Java Collections and Exceptions Demo (Day 29)
-
-1. Make sure JDK 21 is installed.
-2. Open the main project folder in IntelliJ IDEA.
-3. Open the week6-java folder.
-4. Open CollectionsDemo.java.
-5. Click the green Run icon next to the main method.
-6. Enter a student name when prompted.
-7. Enter a numeric grade between 0 and 100.
-8. Check the Run console to verify that the student and grade were added successfully.
-
-# 5. Screenshots
+# 4. Screenshots
 ## Day 1 - HTML Page
 
 ![Day 1 - First HTML page](images/day-01-page.png)
@@ -717,12 +526,39 @@ Running the Java Collections and Exceptions Demo (Day 29)
 
 ![Day 29 - Test 2](week6-java/images/day-29-test-2.png)
 
-# 6. Known Limitations
-NO Known limitation at this stage.
+
+### Day 30 – Student Management System
+
+**Test 1 – Add a Student Successfully**
+
+![Day 30 - Test 1](week6-java/images/day-30-test-1.png)
+
+**Test 2 – View All Students**
+
+![Day 30 - Test 2](week6-java/images/day-30-test-2.png)
+
+**Test 3 – Search for a Student**
+
+![Day 30 - Test 3](week6-java/images/day-30-test-3.png)
+
+**Test 4 – Update Student Information**
+
+![Day 30 - Test 4](week6-java/images/day-30-test-4.png)
+
+**Test 5 – Delete a Student**
+
+![Day 30 - Test 5](week6-java/images/day-30-test-5.png)
+
+**Test 6 – View Empty Student List**
+
+![Day 30 - Test 6](week6-java/images/day-30-test-6.png)
+
+**Test 7 – Exit the Program**
+
+![Day 30 - Test 7](week6-java/images/day-30-test-7.png)
 
 
-
-# 7. Learning Progress
+# 5. Learning Progress
 
 ### Day 01 - Web & Setup
 
@@ -1254,3 +1090,28 @@ The InheritanceDemo application ran successfully. Both student and teacher objec
 **Result:**
 
 The CollectionsDemo application ran successfully. Both test cases accepted valid student information and displayed the updated student grades.
+
+### Day 30 – Student Management System
+
+* Built a console-based Student Management System using Java.
+* Practiced combining classes and objects in a practical application.
+* Used ArrayList to store and manage student records.
+* Implemented methods to add, view, search, update, and delete students.
+* Used Scanner to read user input.
+* Practiced loops and conditional statements to create a menu-driven program.
+* Tested all main operations, including handling an empty student list.
+* Verified that the program exited successfully.
+
+Testing:
+
+* Test Case 1: Added a student successfully – Passed.
+* Test Case 2: Viewed all students – Passed.
+* Test Case 3: Searched for a student by ID – Passed.
+* Test Case 4: Updated student information – Passed.
+* Test Case 5: Deleted a student – Passed.
+* Test Case 6: Verified the empty student list – Passed.
+* Test Case 7: Exited the program successfully – Passed.
+
+Result:
+
+The Student Management System worked successfully. All seven documented test scenarios were completed, and the program exited with code 0.
